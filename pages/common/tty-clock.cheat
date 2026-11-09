@@ -10,7 +10,7 @@ tty-clock -c
 tty-clock -s
 
 # Set the color of the clock using a color code (0-7)
-tty-clock -C <color_number>
+tty-clock -C <0__7>
 
 # Use a custom date format (strftime format)
 tty-clock -f "{{%A, %B %d}}"

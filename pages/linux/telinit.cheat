@@ -10,7 +10,7 @@ telinit 0
 telinit 6
 
 # Change SysV run level
-telinit <2_3_4_5>
+telinit <2__5>
 
 # Change to rescue mode
 telinit 1

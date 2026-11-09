@@ -16,7 +16,7 @@ xsv stats <path_to_file_csv> | xsv table
 xsv select <column1_column2> <path_to_file_csv>
 
 # Show 10 random entries
-xsv sample <10> <path_to_file_csv>
+xsv sample 10 <path_to_file_csv>
 
 # Join a column from one file to another
 xsv join --no-case <column1> <path_to_file1_csv> <column2> <path_to_file2_csv> | xsv table

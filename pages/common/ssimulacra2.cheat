@@ -1,0 +1,10 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/common/ssimulacra2.md
+
+% ssimulacra2, common
+
+# Score a distorted image against the original (both images must have the same dimensions)
+ssimulacra2 <path_to_original_png> <path_to_distorted_png>
+
+# Display the usage and what each score range means
+ssimulacra2

@@ -1,0 +1,22 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/common/deployment.md
+
+% deployment, common
+
+# Continuously deploy repositories listed in `/etc/deployments.csv`, using `/var/deployment` as the base directory for relative paths
+deployment
+
+# Use a specific deployment list and base directory
+deployment <__d___deployments_> <path_to_deployments_csv> <__H___home_> <path_to_directory>
+
+# Clone repositories that are missing locally, then exit
+deployment <__c___clone_only_>
+
+# Simulate a deployment pass by printing commands without executing them
+deployment <__n___dry_run_>
+
+# Set the delay in seconds after each deployment
+deployment --delay <60>
+
+# Move build output from each repository's `dist` directory under the base directory's `dist` directory
+deployment <__D___global_dist_>

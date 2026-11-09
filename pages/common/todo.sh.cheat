@@ -16,7 +16,7 @@ todo.sh do <item_no>
 todo.sh rm <item_no>
 
 # Set an item's [pri]ority (A-Z)
-todo.sh pri <item_no> <priority>
+todo.sh pri <item_no> <A__Z>
 
 # Replace an item
 todo.sh replace <item_no> '<new_description>'

@@ -1,0 +1,10 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/linux/ufw-reload.md
+
+% ufw-reload, linux
+
+# Simulate reloading the firewall without making changes
+sudo ufw --dry-run reload
+
+# Reload `ufw`
+sudo ufw reload

@@ -1,0 +1,28 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/linux/flatpak-install.md
+
+% flatpak-install, linux
+
+# Install an application from a remote source
+flatpak install <remote_name> <com_example_app>
+
+# Install an application for the current user only
+flatpak install <__u___user_> <remote_name> <com_example_app>
+
+# Install a specific branch of an application
+flatpak install <remote_name> <com_example_app>//<branch>
+
+# Install an application from a `.flatpakref` file or URL
+flatpak install --from <path_to_file_flatpakref_https___example_com_file_flatpakref>
+
+# Install an application from a `.flatpak` bundle file
+flatpak install --bundle <path_to_file_flatpak>
+
+# Reinstall an application that is already installed
+flatpak install --reinstall <remote_name> <com_example_app>
+
+# Update an application instead of warning if it is already installed
+flatpak install --or-update <remote_name> <com_example_app>
+
+# Install an application without prompting for confirmation
+flatpak install <__y___assumeyes_> <remote_name> <com_example_app>

@@ -16,4 +16,4 @@ vnstat <__l___live_> <__i___iface_> <network_interface>
 vnstat <__hg___hoursgraph_>
 
 # Measure and show average traffic for 30 seconds
-vnstat <__tr___traffic_> <30>
+vnstat <__tr___traffic_> 30

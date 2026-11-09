@@ -3,14 +3,17 @@
 
 % free, linux
 
-# Display system memory
+# Display system memory in KiB
 free
 
-# Display memory in Bytes/KB/MB/GB
+# Display memory in bytes/KiB/MiB/GiB (power of 1024)
 free -<b_k_m_g>
 
-# Display memory in human-readable units
+# Display memory in the most appropriate human-readable units (KiB/MiB/GiB etc)
 free <__h___human_>
+
+# Display memory in the most appropriate human-readable unit that is a power of 1000 (kB/MB/GB etc)
+free <_h___human> --si
 
 # Refresh the output every 2 seconds
 free <__s___seconds_> 2

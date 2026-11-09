@@ -7,4 +7,4 @@
 qm <_reb_reboot_> <100>
 
 # Reboot a virtual machine after wait for at most 10 seconds
-qm <_reb_reboot_> <100> --timeout <10>
+qm <_reb_reboot_> <100> --timeout 10

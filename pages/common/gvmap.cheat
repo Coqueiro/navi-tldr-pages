@@ -19,4 +19,4 @@ gvmap -c <1_2_3____> <graph_gv> -o <output_xdot>
 gvmap -C <10> <graph_gv> -o <output_xdot>
 
 # Only draw cluster 2 (by default, all clusters are drawn)
-gvmap -highlight=<2> <graph_gv> -o <output_xdot>
+gvmap -highlight=2 <graph_gv> -o <output_xdot>

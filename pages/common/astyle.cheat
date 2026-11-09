@@ -13,7 +13,7 @@ astyle <__A2___style_java_> <path_to_file>
 astyle <__A1___style_allman_> <path_to_file>
 
 # Apply a custom indent using spaces. Choose between 2 and 20 spaces
-astyle <__s___indent_spaces__><number_of_spaces> <path_to_file>
+astyle <__s___indent_spaces__><2__20> <path_to_file>
 
 # Apply a custom indent using tabs. Choose between 2 and 20 tabs
-astyle <__t___indent_tab__><number_of_tabs> <path_to_file>
+astyle <__t___indent_tab__><2__20> <path_to_file>

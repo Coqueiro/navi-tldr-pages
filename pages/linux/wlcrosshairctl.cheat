@@ -1,0 +1,19 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/linux/wlcrosshairctl.md
+
+% wlcrosshairctl, linux
+
+# Start the `wlcrosshair` daemon
+wlcrosshair
+
+# Show the crosshair
+wlcrosshairctl show
+
+# Hide the crosshair
+wlcrosshairctl hide
+
+# Toggle the crosshair visibility
+wlcrosshairctl toggle
+
+# Reload the settings from `~/.config/wlcrosshair/config.toml`
+wlcrosshairctl reload

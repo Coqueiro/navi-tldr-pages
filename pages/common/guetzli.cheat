@@ -10,4 +10,4 @@ guetzli <input_jpg> <output_jpg>
 guetzli <input_png> <output_jpg>
 
 # Compress a JPEG with the desired visual quality (84-100)
-guetzli --quality <quality_value> <input_jpg> <output_jpg>
+guetzli --quality <84__100> <input_jpg> <output_jpg>

@@ -7,7 +7,7 @@
 pw-metadata
 
 # Show metadata with ID 0 in `settings`
-pw-metadata <__n___name_> <settings> <0>
+pw-metadata <__n___name_> settings 0
 
 # List all available metadata objects
 pw-metadata <__l___list_>
@@ -19,7 +19,7 @@ pw-metadata <__m___monitor_>
 pw-metadata <__d___delete_>
 
 # Set `log.level` to 1 in `settings`
-pw-metadata <__n___name_> <settings> <0> <log_level> <1>
+pw-metadata <__n___name_> settings <0> log.level 1
 
 # Display help
 pw-metadata <__h___help_>

@@ -19,4 +19,4 @@ forfiles /m <glob_pattern>
 forfiles /s
 
 # Search for files older than 5 days
-forfiles /d +<5>
+forfiles /d +5

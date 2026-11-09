@@ -19,7 +19,7 @@ kubectl logs <__f___follow_> <pod_name>
 kubectl logs --since <relative_time> <pod_name>
 
 # Show the 10 most recent logs in a pod
-kubectl logs --tail <10> <pod_name>
+kubectl logs --tail 10 <pod_name>
 
 # Show all pod logs for a given deployment
 kubectl logs <_deploy_deployment_>/<deployment_name>

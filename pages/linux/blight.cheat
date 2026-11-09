@@ -4,7 +4,7 @@
 % blight, linux
 
 # Set display brightness to 50%
-blight set <50> <__r___relative_>
+blight set 50 <__r___relative_>
 
 # Show current display brightness
 blight show

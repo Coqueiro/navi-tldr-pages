@@ -11,3 +11,6 @@ sudo do-release-upgrade <__d___devel_release_>
 
 # Upgrade to the latest proposed release
 sudo do-release-upgrade <__p___proposed_>
+
+# Check if a new distribution release is available, without actually updating to it
+do-release-upgrade <__c___check_dist_upgrade_only_>

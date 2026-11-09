@@ -13,7 +13,7 @@ glab issue view <issue_number> <__w___web_>
 glab issue create --web
 
 # List the last 10 issues with the `bug` label
-glab issue list <__P___per_page_> <10> <__l___label_> "<bug>"
+glab issue list <__P___per_page_> 10 <__l___label_> "bug"
 
 # List closed issues made by a specific user
 glab issue list <__c___closed_> --author <username>

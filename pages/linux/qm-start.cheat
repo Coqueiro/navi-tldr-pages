@@ -10,4 +10,4 @@ qm start <100>
 qm start <100> --machine <q35>
 
 # Start a specific virtual machine with a timeout in 60 seconds
-qm start <100> --timeout <60>
+qm start <100> --timeout 60

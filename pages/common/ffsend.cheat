@@ -16,4 +16,4 @@ ffsend upload <path_to_file> <__p___password_> <password>
 ffsend download <url> <__p___password_> <password>
 
 # Upload a file and allow 4 downloads
-ffsend upload <path_to_file> <__d___downloads_> <4>
+ffsend upload <path_to_file> <__d___downloads_> 4

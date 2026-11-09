@@ -10,10 +10,10 @@ ngrep -d any
 ngrep -d <eth0>
 
 # Capture traffic crossing port 22 of interface eth0
-ngrep -d <eth0> port <22>
+ngrep -d <eth0> port 22
 
 # Capture traffic from or to a host
 ngrep host <www_example_com>
 
 # Filter keyword 'User-Agent:' of interface eth0
-ngrep -d <eth0> '<User_Agent_>'
+ngrep -d eth0 'User-Agent:'

@@ -4,13 +4,13 @@
 % ionice, linux
 
 # Run a command with the given scheduling class and priority
-ionice <__c___class_> <scheduling_class> <__n___classdata_> <priority> <command>
+ionice <__c___class_> <1__3> <__n___classdata_> <0__7> <command>
 
 # Set I/O scheduling class of a running process with a specific [p]id, [P]gid, or [u]id
-ionice <__c___class_> <scheduling_class> -<p_P_u> <id>
+ionice <__c___class_> <1__3> -<p_P_u> <id>
 
 # Set the priority of a running process, ignoring failure to do so (this can happen due to insufficient privileges or an old kernel version)
-ionice <__t___ignore_> <__n___classdata_> <priority> <__p___pid_> <process_id>
+ionice <__t___ignore_> <__n___classdata_> <0__7> <__p___pid_> <process_id>
 
 # Print the I/O scheduling class and priority of a running process
 ionice <__p___pid_> <process_id>

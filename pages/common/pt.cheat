@@ -16,4 +16,4 @@ pt {{[-wi|--word-regexp --ignore-case]}} <pattern>
 pt <__G___file_search_regexp_>='<__ext_>' <pattern>
 
 # Find files whose contents match the `regex`, up to 2 directories deep
-pt --depth=<2> -e '<_ba_rz___>'
+pt --depth=2 -e '<_ba_rz___>'

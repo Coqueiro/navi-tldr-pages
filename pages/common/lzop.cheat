@@ -10,7 +10,7 @@ lzop <path_to_file>
 lzop <__d___decompress_> <path_to_file_lzo>
 
 # Compress a file, while specifying the compression level. 0 = Worst, 9 = Best (Default level is 3)
-lzop -<level> <path_to_file>
+lzop -<0__9> <path_to_file>
 
 # Compress a file with the best compression level
 lzop <__9___best_> <path_to_file>
