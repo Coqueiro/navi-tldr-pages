@@ -1,0 +1,19 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/linux/flatpak-info.md
+
+% flatpak-info, linux
+
+# Show information about an installed application or runtime
+flatpak info <com_example_app>
+
+# Show information about a specific branch
+flatpak info <com_example_app> <branch>
+
+# Show the permissions
+flatpak info <__M___show_permissions_> <com_example_app>
+
+# Show the on-disk location
+flatpak info <__l___show_location_> <com_example_app>
+
+# Show the installed size
+flatpak info <__s___show_size_> <com_example_app>

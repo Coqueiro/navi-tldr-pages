@@ -1,0 +1,7 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/linux/fsck.ext4.md
+
+% fsck.ext4, linux
+
+# View documentation for the original command
+tldr e2fsck

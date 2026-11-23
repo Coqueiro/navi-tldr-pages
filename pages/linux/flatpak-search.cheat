@@ -1,0 +1,13 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/linux/flatpak-search.md
+
+% flatpak-search, linux
+
+# Search for an application or runtime
+flatpak search "<text>"
+
+# Search only the remotes of the current user
+flatpak search <__u___user_> "<text>"
+
+# Show specific columns for each result
+flatpak search --columns <name_application_version____> "<text>"

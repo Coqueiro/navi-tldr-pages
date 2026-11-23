@@ -20,3 +20,6 @@ csplit <path_to_file> 5 <__f___prefix_> <prefix>
 
 # Split a file above the first line matching a `regex` pattern
 csplit <path_to_file> /<regex>/
+
+# Split a file before each of the first 100 lines matching a `regex` and use a custom file prefix
+csplit <__k___keep_files_> <__f___prefix_> <prefix> <path_to_file> '/<regex>/' '{99}'

@@ -1,0 +1,28 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/common/xorriso.md
+
+% xorriso, common
+
+# Create an ISO image from a directory
+xorriso -outdev <path_to_image_iso> -map <path_to_directory> /
+
+# Create an ISO image with a volume label using `mkisofs`-compatible options
+xorriso -as mkisofs -o <path_to_image_iso> -V <label> -J -R <path_to_directory>
+
+# List files in the root directory of an ISO image
+xorriso -indev <path_to_image_iso> -ls /
+
+# Find all files in an ISO image matching a pattern
+xorriso -indev <path_to_image_iso> -find / -name '<__txt>'
+
+# Extract all files from an ISO image to a directory
+xorriso -osirrox on -indev <path_to_image_iso> -extract / <path_to_output_directory>
+
+# Extract a single file from an ISO image
+xorriso -osirrox on -indev <path_to_image_iso> -extract /<path_to_file> <path_to_output_file>
+
+# Add a file to an existing ISO image
+xorriso -dev <path_to_image_iso> -map <path_to_file> /<path_in_image>
+
+# Show the table of contents (sessions and size) of an ISO image or disc
+xorriso -indev <path_to_image_iso__dev_sr0> -toc

@@ -1,0 +1,22 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/common/docling.md
+
+% docling, common
+
+# Convert a file to Markdown in the current directory
+docling <path_to_file_pdf>
+
+# Save the converted output to a specific directory
+docling <path_to_file_pdf> --output <path_to_directory>
+
+# Replace images with placeholders, or export them as separate PNG files referenced from the output
+docling --image-export-mode <placeholder_referenced> <path_to_file_pdf>
+
+# Export the document structure and tables to a specific format
+docling --to <json_html_md_text> <path_to_file_pdf>
+
+# Skip OCR to convert native digital PDFs much faster
+docling --no-ocr <path_to_file_pdf>
+
+# Display help
+docling <__h___help_>

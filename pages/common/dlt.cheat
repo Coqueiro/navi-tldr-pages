@@ -1,0 +1,28 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/common/dlt.md
+
+% dlt, common
+
+# Create a pipeline project in the current directory from a verified source or a template
+dlt init <source> <destination>
+
+# List the available sources or destinations
+dlt init <__list_sources___list_destinations>
+
+# List local pipelines
+dlt pipeline <__l___list_pipelines_>
+
+# Display the state of a pipeline
+dlt pipeline <pipeline_name> info
+
+# Display the trace of the last run of a pipeline
+dlt pipeline <pipeline_name> trace
+
+# Display the failed jobs of a pipeline with their error messages
+dlt pipeline <pipeline_name> failed-jobs
+
+# Display the default schema of a pipeline in a specific format
+dlt pipeline <pipeline_name> schema --format <json_yaml_dbml_dot_mermaid>
+
+# Drop tables of specific resources and reset their state
+dlt pipeline <pipeline_name> drop {{resource1 resource2 ...}}

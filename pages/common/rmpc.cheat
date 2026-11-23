@@ -1,7 +1,7 @@
 ; This has been extracted from
-; https://github.com/tldr-pages/tldr/blob/master/pages/linux/rmpc.md
+; https://github.com/tldr-pages/tldr/blob/master/pages/common/rmpc.md
 
-% rmpc, linux
+% rmpc, common
 
 # Start the TUI client
 rmpc
@@ -18,8 +18,8 @@ rmpc update
 # Save the currently playing song's album art to a file
 rmpc albumart <__o___output_> <path_to_cover_jpg>
 
-# Toggle playback control functions (consume plays the song and deletes it from the queue afterwards)
-rmpc <next_prev_stop_consume_togglerepeat_pause_unpause>
+# Control playback (`toggleconsume` removes songs from the queue after they are played)
+rmpc <next_prev_stop_togglepause_toggleconsume_togglerepeat>
 
 # View the currently playing song
 rmpc song

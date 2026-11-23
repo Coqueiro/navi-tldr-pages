@@ -1,0 +1,28 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/osx/fm.md
+
+% fm, osx
+
+# Review and accept the license terms (required once per machine before first use)
+sudo fm license
+
+# Generate a response to a prompt
+fm respond "{{What is Swift?}}"
+
+# Start an interactive chat session with custom instructions
+fm chat <__i___instructions_> "{{You are a coding assistant}}"
+
+# Process text from `stdin` using instructions (`stdin` is ignored if a prompt is also given)
+cat <path_to_file_txt> | fm respond <__i___instructions_> "{{Summarize this text in two sentences}}"
+
+# Generate a JSON schema for an object with a string and an integer property
+fm schema object --name <Person> --string <name> --int <age> ><path_to_schema_json>
+
+# Generate a JSON response that conforms to a schema
+fm respond "{{Amit is 42 years old}}" --schema <path_to_schema_json>
+
+# Count the tokens in a prompt
+fm count-tokens "{{Hello world}}"
+
+# Start an OpenAI-compatible Chat Completions API server on a specific port
+fm serve --port <8080>

@@ -1,0 +1,28 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/common/botan.md
+
+% botan, common
+
+# Compute the digest of a file with a specific algorithm
+botan hash --algo=<SHA_256> <path_to_file>
+
+# Encode a file to Base64
+botan base64_enc <path_to_file>
+
+# Encrypt a file with AES-256/GCM (key and nonce are hex-encoded)
+botan cipher --cipher=AES-256/GCM --key=<hex_key> --nonce=<hex_nonce> --output=<path_to_output_file> <path_to_file>
+
+# Decrypt a file with AES-256/GCM
+botan cipher --cipher=AES-256/GCM --decrypt --key=<hex_key> --nonce=<hex_nonce> --output=<path_to_output_file> <path_to_file>
+
+# Generate an RSA private key
+botan keygen --algo=RSA --params=2048 ><path_to_private_key_pem>
+
+# Print 16 random bytes
+botan rng 16
+
+# Display help
+botan --help
+
+# Display version
+botan version

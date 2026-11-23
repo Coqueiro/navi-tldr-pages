@@ -19,7 +19,7 @@ spf <___fch___fix_config_file_>
 spf <__c___config_file_> <path_to_config_toml> <___hf___hotkey_file_> <path_to_hotkey_toml>
 
 # Write the path of the first selected file to this file and exit
-spf <___cf___chooser_file_> <tmp_chooser_result>
+spf <___cf___chooser_file_> <path_to_chooser_result>
 
 # Show internal configuration and data directory paths
 spf <_pl_path_list_>

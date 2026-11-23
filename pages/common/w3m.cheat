@@ -13,7 +13,7 @@ w3m <https___example_com> -M
 w3m <https___example_com> -no-mouse
 
 # Open a new browser tab
-<Shift t>
+<T>
 
 # Display your browser history
 <Ctrl h>

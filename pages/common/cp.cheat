@@ -24,5 +24,5 @@ cp <__i___interactive_> <__ext> <path_to_target_directory>
 # Follow symbolic links before copying
 cp <__L___dereference_> <link> <path_to_target_directory>
 
-# Use the full path of source files, creating any missing intermediate directories when copying
-cp --parents <source_path_to_file> <path_to_target_file>
+# Use the path to the source files given from the command line, creating any missing intermediate directories when copying
+cp --parents <source_path_to_file> <path_to_target_directory>

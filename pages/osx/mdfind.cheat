@@ -10,4 +10,4 @@ mdfind -name <file>
 mdfind "<query>"
 
 # Find a file containing a string, in a given directory
-mdfind -onlyin <directory> "<query>"
+mdfind -onlyin <path_to_directory> "<query>"

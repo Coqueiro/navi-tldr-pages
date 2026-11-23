@@ -19,4 +19,4 @@ pssh <__i___inline_> <__h___hosts_> <path_to_hosts_file> <__A___askpass_> <__l__
 pssh <__i___inline_> <__h___hosts_> <path_to_hosts_file> <__x___extra_arg_> "{{-O VisualHostKey=yes}}" {{hostname --ip-addresses}}
 
 # Run a command limiting the number of parallel connections to 10
-pssh <__i___inline_> <__h___hosts_> <path_to_hosts_file> <__p__par_> <10> '{{cd dir; ./script.sh; exit}}'
+pssh <__i___inline_> <__h___hosts_> <path_to_hosts_file> <__p__par_> 10 '{{cd dir; ./script.sh; exit}}'

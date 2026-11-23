@@ -1,0 +1,28 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/common/clang-repl.md
+
+% clang-repl, common
+
+# Run the C++ REPL
+clang-repl
+
+# Run C++ from a file
+clang-repl '#include "<test_cpp>"'
+
+# Run C++ code directly from the command line
+clang-repl '{{#include <iostream>}}' '{{std::cout << "test\n";}}' '<___>'
+
+# [Interactive] Evaluate a value
+<24__text_>
+
+# [Interactive] Undo the last statement
+%undo
+
+# [Interactive] Link a dynamic library
+%lib <library_so_1>
+
+# [Interactive] Exit the environment
+{{%quit|<Ctrl c>}}
+
+# [Interactive] Display help
+%help

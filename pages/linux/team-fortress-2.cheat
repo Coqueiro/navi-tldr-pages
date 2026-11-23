@@ -1,0 +1,10 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/linux/team-fortress-2.md
+
+% team-fortress-2, linux
+
+# Start the server
+<path_to>/srcds_run_64 +map <ctf_2fort>
+
+# Set the maximum player count
+<path_to>/srcds_run_64 +map <ctf_2fort> +maxplayers <2__100>

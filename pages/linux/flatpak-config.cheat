@@ -1,0 +1,19 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/linux/flatpak-config.md
+
+% flatpak-config, linux
+
+# List all configuration settings
+flatpak config --list
+
+# Display the value of a specific configuration setting
+flatpak config --get <key>
+
+# Set a configuration setting
+flatpak config --set <key> <value>
+
+# Remove a configuration setting
+flatpak config --unset <key>
+
+# List system-wide configuration settings instead of per-user
+flatpak config --system --list

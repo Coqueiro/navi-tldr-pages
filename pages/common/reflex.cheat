@@ -10,7 +10,7 @@ reflex make
 reflex <__r___regex_> '<__go_>' {{go run .}}
 
 # Ignore a directory when watching for changes
-reflex <__G___inverse_regex_> '<_dir_>' <command>
+reflex <__G___inverse_regex_> '<_directory_name>/' <command>
 
 # Run command when reflex starts and restarts on file changes
 reflex <__s___start_service_> true <command>

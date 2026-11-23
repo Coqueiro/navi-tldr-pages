@@ -10,7 +10,7 @@ gzip <path_to_file>
 gzip <__d___decompress_> <path_to_file_gz>
 
 # Display the name and reduction percentage for each file compressed
-gzip <__v___verbose_> <path_to_file_gz>
+gzip <__v___verbose_> <path_to_file>
 
 # Compress a file, keeping the original file
 gzip <__k___keep_> <path_to_file>

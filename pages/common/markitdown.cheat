@@ -1,0 +1,19 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/common/markitdown.md
+
+% markitdown, common
+
+# Convert a file and print to `stdout`
+markitdown <path_to_file_pdf>
+
+# Save output to a specific file
+markitdown <path_to_file_pdf> <__o___output_> <path_to_output_md>
+
+# Keep embedded base64 images instead of truncating them (such as from DOCX or HTML)
+markitdown --keep-data-uris <path_to_file_docx>
+
+# Convert a file using Azure Document Intelligence
+markitdown <path_to_file_pdf> <__d___use_docintel_> <__e___endpoint_> <endpoint_url>
+
+# Display help
+markitdown <__h___help_>

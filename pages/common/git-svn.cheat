@@ -4,10 +4,10 @@
 % git-svn, common
 
 # Clone an SVN repository
-git svn clone <https___example_com_subversion_repo> <local_directory>
+git svn clone <https___example_com_subversion_repo> <path_to_local_directory>
 
 # Clone an SVN repository starting at a given revision number
-git svn clone <__r___revision_> <1234>:HEAD <https___svn_example_net_subversion_repo> <local_directory>
+git svn clone <__r___revision_> <1234>:HEAD <https___svn_example_net_subversion_repo> <path_to_local_directory>
 
 # Update local clone from the remote SVN repository
 git svn rebase

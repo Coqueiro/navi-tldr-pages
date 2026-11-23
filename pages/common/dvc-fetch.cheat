@@ -9,8 +9,8 @@ dvc fetch
 # Fetch changes from a specific remote upstream repository
 dvc fetch <__r___remote_> <remote_name>
 
-# Fetch the latest changes for a specific target/s
-dvc fetch <target_s>
+# Fetch the latest changes for a specific targets
+dvc fetch {{target1 target2 ...}}
 
 # Fetch changes for all branch and tags
 dvc fetch <__a___all_branches_> <__T___all_tags_>

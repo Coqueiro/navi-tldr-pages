@@ -16,7 +16,7 @@ exo zone <__O___output_format_> <json>
 exo compute instance create <instance_name> --zone <zone> <__Q___quiet_>
 
 # List just the name of all of the buckets in the Organization
-exo storage list <__O___output_template_> '\{\{ .Name \}\}
+exo storage list --output-template '\{\{ .Name \}\}'
 
 # Display help for a specific sub-command
 exo <iam> <__h___help_>

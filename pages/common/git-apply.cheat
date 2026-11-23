@@ -19,4 +19,4 @@ git apply --stat --apply <path_to_file>
 git apply <__R___reverse_> <path_to_file>
 
 # Store the patch result in the index without modifying the working tree
-git apply --cache <path_to_file>
+git apply --cached <path_to_file>

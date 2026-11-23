@@ -3,8 +3,8 @@
 
 % gdisk, linux
 
-# List partitions
-sudo gdisk <__l___list_>
+# [l]ist partitions
+sudo gdisk -l <_dev_sdX>
 
 # Start the interactive partition manipulator
 sudo gdisk <_dev_sdX>

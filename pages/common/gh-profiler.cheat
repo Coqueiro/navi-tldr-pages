@@ -1,0 +1,16 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/common/gh-profiler.md
+
+% gh-profiler, common
+
+# Profile a GitHub user, or the author of a PR or issue in the current repository
+gh-profiler <username_pr_number_issue_number>
+
+# Show a concise profile with one flag per category
+gh-profiler <username_pr_number_issue_number> --concise
+
+# Show a verbose profile, including explanations for each flag
+gh-profiler <username_pr_number_issue_number> <__v___verbose_>
+
+# Profile the authors of the most recently opened PRs in a repository
+gh-profiler https://github.com/<owner>/<repo> <__n___num_targets_> <10>

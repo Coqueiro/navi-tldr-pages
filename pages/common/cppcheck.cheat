@@ -19,7 +19,7 @@ cppcheck --errorlist
 cppcheck --suppress <test_id1> --suppress <test_id2> <path_to_file_cpp>
 
 # Check the current directory, providing paths for include files located outside it (e.g. external libraries)
-cppcheck -I <include_directory_1> -I <include_directory_2> .
+cppcheck -I <path_to_include_directory_1> -I <path_to_include_directory_2> .
 
 # Check a Microsoft Visual Studio project (`*.vcxproj`) or solution (`*.sln`)
 cppcheck --project <path_to_project_sln>

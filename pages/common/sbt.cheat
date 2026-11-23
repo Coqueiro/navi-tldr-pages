@@ -22,7 +22,7 @@ sbt compile
 sbt -sbt-version <version>
 
 # Use a specific jar file as the sbt launcher
-sbt -sbt-jar <path>
+sbt -sbt-jar <path_to_sbt_launch_jar>
 
 # Display help
 sbt -h

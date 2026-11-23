@@ -13,7 +13,7 @@ filen upload <path_to_local_file> <remote_folder_id>
 filen download <remote_id> <path_to_local_destination>
 
 # List files and folders inside a remote folder
-filen ls <remote_folder>
+filen ls <path_to_remote_folder>
 
 # Delete a remote file or folder (move it to trash)
 filen rm <remote_id>
@@ -22,7 +22,7 @@ filen rm <remote_id>
 filen trash restore <remote_id>
 
 # Synchronize a local folder with a remote folder (two-way sync)
-filen sync <path_to_local_folder>:/<remote_folder> --continuous
+filen sync <path_to_local_folder>:/<path_to_remote_folder> --continuous
 
 # Download changes from the cloud to a local folder (one-way sync)
-filen sync <path_to_local_folder>:ctl:/<remote_folder>
+filen sync <path_to_local_folder>:ctl:/<path_to_remote_folder>

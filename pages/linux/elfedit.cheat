@@ -1,0 +1,28 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/linux/elfedit.md
+
+% elfedit, linux
+
+# Change the machine type of an ELF file
+elfedit --output-mach <x86_64_i386_iamcu____> <path_to_file>
+
+# Change the machine type only in files that currently have a specific machine type
+elfedit --input-mach <i386> --output-mach <iamcu> {{path/to/file1 path/to/file2 ...}}
+
+# Change the file type to relocatable, executable, or shared object
+elfedit --output-type <rel_exec_dyn> <path_to_file>
+
+# Change the OSABI
+elfedit --output-osabi <none_Linux_FreeBSD____> <path_to_file>
+
+# Change the ABI version
+elfedit --output-abiversion <0__255> <path_to_file>
+
+# Enable an x86 feature in an executable or shared library
+elfedit --enable-x86-feature <ibt_shstk_lam_u48_lam_u57> <path_to_file>
+
+# Disable an x86 feature in an executable or shared library
+elfedit --disable-x86-feature <ibt_shstk_lam_u48_lam_u57> <path_to_file>
+
+# Display help
+elfedit <__h___help_>

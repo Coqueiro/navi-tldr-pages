@@ -7,16 +7,16 @@
 xml <_ed_edit_> <__d___delete_> "<XPATH1>" <path_to_input_xml_uri>
 
 # Move an element node of an XML document from XPATH1 to XPATH2
-xml <_ed_edit_> <__m___move_> "<XPATH1>" "<XPATH2>" <path_to_input_xml_uri>
+xml <_ed_edit_> <__m___move_> "XPATH1" "XPATH2" <path_to_input_xml_uri>
 
 # Rename all attributes named "id" to "ID"
-xml <_ed_edit_> <__r___rename_> "<_____id>" -v "<ID>" <path_to_input_xml_uri>
+xml <_ed_edit_> <__r___rename_> "//*/@id" -v "ID" <path_to_input_xml_uri>
 
 # Rename sub-elements of the element "table" that are named "rec" to "record"
-xml <_ed_edit_> <__r___rename_> "<_xml_table_rec>" -v "<record>" <path_to_input_xml_uri>
+xml <_ed_edit_> <__r___rename_> "/xml/table/rec" -v "record" <path_to_input_xml_uri>
 
 # Update the XML table record with "id=3" to the value "id=5"
-xml <_ed_edit_> <__u___update_> "<xml_table_rec__id_3___id>" <__v___value_> <5> <path_to_input_xml_uri>
+xml <_ed_edit_> <__u___update_> "xml/table/rec[@id=3]/@id" <__v___value_> 5 <path_to_input_xml_uri>
 
 # Display help
 xml <_ed_edit_> <__h___help_>

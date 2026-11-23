@@ -7,16 +7,16 @@
 borg init <__e___encryption_> <repokey_keyfile_none____> <path_to_repo_directory>
 
 # Back up a directory into the repository, creating an archive called "Monday"
-borg create --progress <path_to_repo_directory>::<Monday> <path_to_source_directory>
+borg create --progress <path_to_repo_directory>::Monday <path_to_source_directory>
 
 # List all archives in a repository
 borg list <path_to_repo_directory>
 
 # Extract a specific directory from the "Monday" archive in a remote repository, excluding all `*.ext` files
-borg extract <user>@<host>:<path_to_repo_directory>::<Monday> <path_to_target_directory> --exclude '<__ext>'
+borg extract <user>@<host>:<path_to_repo_directory>::Monday <path_to_target_directory> --exclude '*.ext'
 
 # Prune a repository by deleting all archives older than 7 days, listing changes
-borg prune --keep-within <7d> --list <path_to_repo_directory>
+borg prune --keep-within 7d --list <path_to_repo_directory>
 
 # Mount a repository as a FUSE filesystem
 borg mount <path_to_repo_directory>::<Monday> <path_to_mount_point>

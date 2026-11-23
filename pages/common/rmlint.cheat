@@ -10,7 +10,7 @@ rmlint {{path/to/directory1 path/to/directory2 ...}}
 rmlint <__s___size_> <1MB> <path_to_directory> // <path_to_original_directory>
 
 # Check for space wasters, keeping everything in the untagged directories
-rmlint <__k___keep_all_untagged_> <path_to_directory> // <path_to_original_directory>
+rmlint <__K___keep_all_untagged_> <path_to_directory> // <path_to_original_directory>
 
 # Delete duplicate files found by an execution of `rmlint`
 ./rmlint.sh

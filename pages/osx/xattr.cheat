@@ -16,4 +16,4 @@ xattr -d <com_apple_quarantine> <file>
 xattr -c <file>
 
 # Recursively delete an attribute in a given directory
-xattr -rd <attribute_key> <directory>
+xattr -rd <attribute_key> <path_to_directory>

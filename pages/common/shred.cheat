@@ -20,3 +20,6 @@ shred <__u___remove_> <path_to_file>
 
 # Overwrite a file 100 times, add a final overwrite with zeros, remove the file after overwriting it, and show verbose progress on the screen
 shred {{[-vzu|--verbose --zero --remove]}} <__n___iterations_> 100 <path_to_file>
+
+# Overwrite a file using a specific source of random data
+shred --random-source <_dev_urandom> <path_to_file>

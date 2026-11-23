@@ -1,0 +1,16 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/linux/ufw-show.md
+
+% ufw-show, linux
+
+# Show added rules in the same format as they were entered
+sudo ufw show added
+
+# Show listening ports and the rules that apply to them
+sudo ufw show listening
+
+# Show all `iptables` chains and rules of the running firewall
+sudo ufw show raw
+
+# Show a specific part of the running ruleset
+sudo ufw show <builtins_before_rules_user_rules_after_rules_logging_rules>

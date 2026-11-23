@@ -7,7 +7,7 @@
 pio check
 
 # Perform a basic analysis check on a specific project
-pio check <__d___project_dir_> <project_directory>
+pio check <__d___project_dir_> <path_to_project_directory>
 
 # Perform an analysis check for a specific environment
 pio check <__e___environment_> <environment>

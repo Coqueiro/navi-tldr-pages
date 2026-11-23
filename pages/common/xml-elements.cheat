@@ -16,7 +16,7 @@ xml <_el_elements_> -v <path_to_input_xml_uri> ><path_to_elements_xpath>
 xml <_el_elements_> -u <path_to_input_xml_uri>
 
 # Print sorted unique elements from an XML document up to a depth of 3
-xml <_el_elements_> -d<3> <path_to_input_xml_uri>
+xml <_el_elements_> -d3 <path_to_input_xml_uri>
 
 # Display help
 xml <_el_elements_> --help

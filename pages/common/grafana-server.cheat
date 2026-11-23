@@ -1,0 +1,22 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/common/grafana-server.md
+
+% grafana-server, common
+
+# Start the Grafana server
+grafana server
+
+# Start with a specific config file
+grafana server --config <path_to_grafana_ini>
+
+# Start with a specific homepath (defaults to the working directory)
+grafana server --homepath <path_to_grafana>
+
+# Write the server process ID to a file
+grafana server --pidfile <path_to_file_pid>
+
+# Override configuration options
+grafana server --configOverrides <cfg_default_paths_log_path_to_logfile>
+
+# Print the current version along with all dependency versions
+grafana server --vv

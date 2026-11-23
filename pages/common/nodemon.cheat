@@ -6,7 +6,7 @@
 # Execute the specified file and watch a specific file for changes
 nodemon <path_to_file_js>
 
-# Manually restart nodemon (note nodemon must already be active for this to work)
+# [Interactive] Manually restart nodemon
 rs
 
 # Ignore specific files

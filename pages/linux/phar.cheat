@@ -10,7 +10,7 @@ phar add -f <path_to_phar_file> {{path/to/file_or_directory1 path/to/file_or_dir
 phar list -f <path_to_phar_file>
 
 # Delete the specified file or directory from a Phar file
-phar delete -f <path_to_phar_file> -e <file_or_directory>
+phar delete -f <path_to_phar_file> -e <path_to_file_or_directory>
 
 # Compress or uncompress files and directories in a Phar file
 phar compress -f <path_to_phar_file> -c <algorithm>

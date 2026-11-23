@@ -6,17 +6,20 @@
 # Open a new terminal
 kitty
 
-# Open a terminal with the specified title for the window
-kitty --title "<title>"
+# Run a command in a new terminal window
+kitty <command>
 
-# Start the theme-chooser builtin
+# Open a terminal with a fixed operating system window title
+kitty <__T___title_> "<title>"
+
+# Open a terminal using the built-in defaults
+kitty <__c___config_> NONE
+
+# Choose and apply a color theme interactively (updates `kitty.conf`)
 kitty +kitten themes
 
-# Display an image in the terminal
-kitty +kitten icat <path_to_image>
+# Display an image in a terminal that supports the kitty graphics protocol
+kitty +kitten icat "<path_to_image>"
 
-# Copy the contents of `stdin` to the clipboard
-echo <example> | kitty +kitten clipboard
-
-# Open a terminal without loading the user config
-kitty --config NONE
+# Copy text to the clipboard (requires a terminal that allows OSC 52 writes)
+printf '%s' "<text>" | kitty +kitten clipboard

@@ -22,4 +22,4 @@ zip {{[-re|--recurse-paths --encrypt]}} <path_to_compressed_zip> {{path/to/file_
 zip {{[-rs|--recurse-paths --split-size]}} <3g> <path_to_compressed_zip> {{path/to/file_or_directory1 path/to/file_or_directory2 ...}}
 
 # Print a specific archive contents
-zip {{[-sf|--split-size --freshen]}} <path_to_compressed_zip>
+zip <__sf___show_files_> <path_to_compressed_zip>

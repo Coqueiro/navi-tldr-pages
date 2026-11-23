@@ -9,5 +9,5 @@ rpicam-still <__e___encoding_> <bmp_png_rgb_yuv420> <__o___output_> <path_to_fil
 # Capture a raw image
 rpicam-still <__r___raw_> <__o___output_> <path_to_file_jpg>
 
-# Capture a 100 second exposure image
+# Capture a 100 millisecond exposure image
 rpicam-still <__o___output_> <path_to_file_jpg> --shutter 100000

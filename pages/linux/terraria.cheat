@@ -8,3 +8,15 @@
 
 # Start a Terraria server
 <path_to>/TerrariaServer -world <path_to_world_wld>
+
+# [Interactive] Send a message as the server
+say <message>
+
+# [Interactive] Kick or ban a player
+<kick_ban> <player_name>
+
+# [Interactive] Shut down the server gracefully
+exit
+
+# [Interactive] Display help
+help

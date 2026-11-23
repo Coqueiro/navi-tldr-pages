@@ -10,7 +10,7 @@ pg_waldump <start_segment>
 pg_waldump <start_segment> <end_segment>
 
 # Specify the WAL file directory
-pg_waldump <start_segment> <end_segment> <__p___path_> <path>
+pg_waldump <start_segment> <end_segment> <__p___path_> <path_to_directory>
 
 # Follow new WAL entries as they arrive
 pg_waldump <start_segment> <end_segment> <__f___follow_>

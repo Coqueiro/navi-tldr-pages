@@ -4,16 +4,16 @@
 % sshfs, common
 
 # Mount remote directory
-sshfs <username>@<remote_host>:<remote_directory> <path_to_mount_point>
+sshfs <username>@<remote_host>:<path_to_remote_directory> <path_to_mount_point>
 
 # Unmount remote directory
 umount <path_to_mount_point>
 
 # Mount remote directory from server with specific port
-sshfs <username>@<remote_host>:<remote_directory> -p <2222>
+sshfs <username>@<remote_host>:<path_to_remote_directory> -p <2222> <path_to_mount_point>
 
 # Use compression
-sshfs <username>@<remote_host>:<remote_directory> -C
+sshfs <username>@<remote_host>:<path_to_remote_directory> -C <path_to_mount_point>
 
 # Follow symbolic links
-sshfs -o follow_symlinks <username>@<remote_host>:<remote_directory> <path_to_mount_point>
+sshfs -o follow_symlinks <username>@<remote_host>:<path_to_remote_directory> <path_to_mount_point>

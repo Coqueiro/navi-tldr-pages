@@ -13,4 +13,4 @@ nsenter <__t___target_> <process_id> --<mount_uts_ipc_net_pid_user_cgroup> <comm
 nsenter <__t___target_> <process_id> <__u___uts_> <__T___time_> <__i___ipc_> -- <command> <command_arguments>
 
 # Run a specific command in an existing process's namespace by referencing procfs
-nsenter <__p___pid__>/proc/<process_id>/pid/net -- <command> <command_arguments>
+nsenter <__n___net__>/proc/<process_id>/ns/net -- <command> <command_arguments>

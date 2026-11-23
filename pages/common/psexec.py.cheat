@@ -13,7 +13,7 @@ psexec.py <domain>/<username>:<password>@<target> <command>
 psexec.py -c <filename> <domain>/<username>:<password>@<target> <command>
 
 # Execute a command from a specific path on a remote target
-psexec.py -path <path> <domain>/<username>:<password>@<target> <command>
+psexec.py -path "<path_to_remote_directory>" <domain>/<username>:<password>@<target> <command>
 
 # Authenticate using pass-the-hash authentication instead of a password
 psexec.py -hashes <LM_Hash>:<NT_Hash> <domain>/<username>@<target>

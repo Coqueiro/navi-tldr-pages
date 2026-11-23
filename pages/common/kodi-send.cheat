@@ -3,6 +3,18 @@
 
 % kodi-send, common
 
+# Send a navigation event
+kodi-send <__a___action_> <Up_Down_Left_Right_Select_Back_ContextMenu____>
+
+# Activate a specific window
+kodi-send <__a___action_> "ActivateWindow(<Home_Videos_Settings____>)"
+
+# Control the media player
+kodi-send <__a___action_> "PlayerControl(<Play_Stop_Forward_Rewind____>)"
+
+# Send keyboard key presses
+kodi-send --button <key1> --button <key2> --button <___>
+
 # Quit Kodi
 kodi-send <__a___action_> Quit
 
@@ -11,3 +23,6 @@ kodi-send <__a___action_> Reboot
 
 # Send an action to a remote host
 kodi-send --host <192_168_0_1> --port <9777> <__a___action_> <Quit>
+
+# Display help
+kodi-send <______help_>

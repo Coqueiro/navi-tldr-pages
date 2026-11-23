@@ -1,0 +1,25 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/linux/flatpak-uninstall.md
+
+% flatpak-uninstall, linux
+
+# Uninstall an application or runtime
+flatpak uninstall <com_example_app>
+
+# Uninstall an application from the per-user installation
+flatpak uninstall <__u___user_> <com_example_app>
+
+# Uninstall an application and delete its data in `~/.var/app`
+flatpak uninstall --delete-data <com_example_app>
+
+# Uninstall all unused applications and runtimes
+flatpak uninstall --unused
+
+# Delete the data of all applications that are no longer installed
+flatpak uninstall --delete-data
+
+# Uninstall an application without prompting for confirmation
+flatpak uninstall <__y___assumeyes_> <com_example_app>
+
+# Uninstall all applications and runtimes
+flatpak uninstall --all

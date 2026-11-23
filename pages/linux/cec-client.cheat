@@ -15,8 +15,8 @@ sudo cec-client <__o___osd_name_> <name>
 # Send a single command
 echo {{on 0}} | sudo cec-client <__s___single_command_>
 
-# Set a device to standby in interactive mode
+# [Interactive] Set a device to standby
 standby <0>
 
-# Turn a device on in interactive mode
+# [Interactive] Turn a device on
 on <0>

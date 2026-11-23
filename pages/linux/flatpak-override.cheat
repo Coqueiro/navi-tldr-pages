@@ -1,0 +1,25 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/linux/flatpak-override.md
+
+% flatpak-override, linux
+
+# Show the overrides of an application
+flatpak override --show <com_example_app>
+
+# Grant an application access to a filesystem location
+flatpak override --filesystem <home_host_xdg_download_path_to_directory> <com_example_app>
+
+# Grant an application read-only access to a directory
+flatpak override --filesystem <path_to_directory>:ro <com_example_app>
+
+# Stop sharing the network with an application
+flatpak override --unshare network <com_example_app>
+
+# Set an environment variable for an application
+flatpak override --env <VARIABLE>=<value> <com_example_app>
+
+# Apply an override for the current user only
+flatpak override <__u___user_> --nosocket <wayland> <com_example_app>
+
+# Remove all overrides of an application
+flatpak override --reset <com_example_app>

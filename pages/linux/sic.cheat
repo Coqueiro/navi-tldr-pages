@@ -12,11 +12,11 @@ sic -h <host> -n <nickname>
 # Connect to a given host, using a given nickname and password
 sic -h <host> -n <nickname> -k <password>
 
-# Join a channel
-:j #<channel><Enter>
+# [Interactive] Join a channel
+:j #<channel>
 
-# Send a message to a channel or user
-:m #<channel_user><Enter>
+# [Interactive] Send a message to a channel or user
+:m #<channel_user>
 
-# Set default channel or user
-:s #<channel_user><Enter>
+# [Interactive] Set default channel or user
+:s #<channel_user>

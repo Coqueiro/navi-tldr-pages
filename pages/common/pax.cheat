@@ -19,4 +19,4 @@ pax -w {{path/to/file1 path/to/file2 ...}} ><target_tar>
 pax -rf <source_tar>
 
 # Copy to a directory, while keeping the original metadata; `target/` must exist
-pax -rw <path_to_file1> {{path/to/directory1 path/to/directory2 ...}} <target_>
+pax -rw <path_to_file1> {{path/to/directory1 path/to/directory2 ...}} <target>/

@@ -1,0 +1,10 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/common/terraform-version.md
+
+% terraform-version, common
+
+# Show the current Terraform version
+terraform version
+
+# Output version information in JSON format
+terraform version -json

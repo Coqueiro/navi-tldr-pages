@@ -16,7 +16,7 @@ git worktree add <path_to_directory> -b <new_branch>
 git worktree list
 
 # Move an existing worktree to a new location
-git worktree move <path_to_worktree> <new_path>
+git worktree move <path_to_worktree> <path_to_new_worktree>
 
 # Remove a worktree directory and its metadata (only if it has no uncommitted changes)
 git worktree remove <path_to_worktree>

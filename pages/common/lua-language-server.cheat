@@ -1,0 +1,10 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/common/lua-language-server.md
+
+% lua-language-server, common
+
+# Perform a diagnosis report, including code style checks if enabled
+lua-language-server --check <path_to_project>
+
+# Perform a diagnosis report with the specified check level (defaults to Warning)
+lua-language-server --check <path_to_project> --checklevel <Error_Warning_Information_Hint>

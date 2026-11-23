@@ -16,7 +16,7 @@ st <__s___sum_> <path_to_file>
 st <__m___mean_> <path_to_file>
 
 # Print only the standard deviation
-st <__s___sd_> <path_to_file>
+st <__sd___stddev_> <path_to_file>
 
 # Transpose output (keys in one column, values in another)
-st <__t___transpose_> <path_to_file>
+st <__to___transpose_output_> <path_to_file>

@@ -13,7 +13,7 @@ sfdk scrape <__n___dry_run_>
 sfdk scrape --stable
 
 # Scrape while saving patches to a specified output directory
-sfdk scrape <__o___output_dir_> <directory>
+sfdk scrape <__o___output_dir_> <path_to_output_directory>
 
 # Scrape without removing commits from submodules after creating patches
 sfdk scrape --keep

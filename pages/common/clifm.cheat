@@ -6,11 +6,11 @@
 # Start CliFM
 clifm
 
-# Open the file or directory whose ELN (entry list number) is 12
+# [Interactive] Open the file or directory whose ELN (entry list number) is 12
 12
 
-# Create a new file and a new directory
-<n><file> <dir>/
+# Create a file and a directory at the specified paths
+n <path_to_file> <path_to_directory>/
 
 # Search for PDF files in the current directory
 </>*.pdf

@@ -1,0 +1,28 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/common/tailscale-serve.md
+
+% tailscale-serve, common
+
+# Expose an HTTP server running at 127.0.0.1:3000 in the foreground
+tailscale serve 3000
+
+# Expose an HTTP server running at 127.0.0.1:3000 in the background
+tailscale serve --bg 3000
+
+# Expose a local file or directory
+tailscale serve /<path_to_file_or_directory>
+
+# Expose a local server on a specific HTTPS port
+tailscale serve --https <8443> <localhost_3000>
+
+# Stop serving on a specific HTTPS port
+tailscale serve --https <443> off
+
+# Display the current serve configuration
+tailscale serve status
+
+# Display the current serve configuration in JSON format
+tailscale serve status --json
+
+# Remove all serve configuration
+tailscale serve reset

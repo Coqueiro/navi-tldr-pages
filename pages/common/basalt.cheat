@@ -1,0 +1,19 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/common/basalt.md
+
+% basalt, common
+
+# Open Basalt and select a vault from the vault selector
+basalt
+
+# Open a specific note file
+basalt <path_to_note_md>
+
+# Open Basalt with a specific theme
+basalt --theme <theme_name>
+
+# Display version
+basalt --version
+
+# Display help
+basalt --help

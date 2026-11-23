@@ -19,7 +19,7 @@ safe tree <path>
 safe move <path_to_old_secret> <path_to_new_secret>
 
 # Generate a new 2048-bit SSH key-pair and store it
-safe ssh <2048> <path_to_secret>
+safe ssh 2048 <path_to_secret>
 
 # Set non-sensitive keys for a secret
 safe set <path_to_secret> <key>=<value>

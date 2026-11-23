@@ -13,4 +13,4 @@ clang-tidy <path_to_file_cpp> -checks=<___cppcoreguidelines__>
 clang-tidy -checks={{*}} -list-checks
 
 # Specify defines and includes as compilation options (after `--`)
-clang-tidy <path_to_file_cpp> -- -I<my_project_include> -D<definitions>
+clang-tidy <path_to_file_cpp> -- -I<path_to_include> -D<definitions>

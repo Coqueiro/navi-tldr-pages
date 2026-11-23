@@ -16,7 +16,7 @@ fish <__c___command_> "{{echo 'fish is executed'}}"
 fish <path_to_script_fish>
 
 # Check a specific script for syntax errors
-fish <__N___no_execute_> <path_to_script_fish>
+fish <__n___no_execute_> <path_to_script_fish>
 
 # Execute specific commands from `stdin`
 {{echo "echo 'fish is executed'"}} | fish

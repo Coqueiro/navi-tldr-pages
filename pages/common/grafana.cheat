@@ -1,0 +1,16 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/common/grafana.md
+
+% grafana, common
+
+# Start the Grafana server
+grafana server
+
+# List installed plugins with the CLI
+grafana cli plugins ls
+
+# Display help
+grafana <__h___help_>
+
+# Display version
+grafana <__v___version_>

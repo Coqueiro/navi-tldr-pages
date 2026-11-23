@@ -10,7 +10,7 @@ iostat
 iostat -m
 
 # Display CPU statistics
-iostat <__c___compact_>
+iostat -c
 
 # Display disk statistics with disk names (including LVM)
 iostat -N

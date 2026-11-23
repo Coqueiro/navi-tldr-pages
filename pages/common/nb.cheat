@@ -16,7 +16,7 @@ nb list
 nb <_to_todos_> <_a_add_> <title>
 
 # Import a file
-nb import (<path_to_file_url>)
+nb import <path_to_file_url>
 
 # Search for notes containing a keyword
 nb <_q_search_> "<keyword>"

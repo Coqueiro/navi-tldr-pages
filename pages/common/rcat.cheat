@@ -3,5 +3,8 @@
 
 % rcat, common
 
-# View documentation for the original command
-tldr rc
+# Start listening on a specific port
+rcat listen <port>
+
+# Start a reverse shell
+rcat connect -s <shell> <host> <port>

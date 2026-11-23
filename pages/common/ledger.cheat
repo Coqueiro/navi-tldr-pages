@@ -10,7 +10,7 @@ ledger balance --file <path_to_ledger_journal>
 ledger register <expenses> <__S___sort_> <amount>
 
 # Print total Expenses other than Drinks and Food
-ledger balance <Expenses> and not (<Drinks> or <Food>)
+ledger balance <Expenses> and not \(<Drinks> or <Food>\)
 
 # Print a budget report
 ledger budget
