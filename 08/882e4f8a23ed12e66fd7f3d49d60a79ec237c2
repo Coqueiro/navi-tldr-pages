@@ -1,0 +1,174 @@
+pages/android/monkey.cheat
+  h_5939b3df63fc5f 1-10
+pages/common/aireplay-ng.cheat
+  h_5939b3df63fc5f 6-7
+pages/common/awk.cheat
+  h_5939b3df63fc5f 28
+pages/common/baidupcs-go.cheat
+  h_5939b3df63fc5f 1-25
+pages/common/brew-deps.cheat
+  h_5939b3df63fc5f 1-28
+pages/common/bzip2.cheat
+  h_5939b3df63fc5f 19
+pages/common/bzip3.cheat
+  h_5939b3df63fc5f 19
+pages/common/calligrasheets.cheat
+  h_5939b3df63fc5f 10-22
+pages/common/calligrastage.cheat
+  h_5939b3df63fc5f 10-22
+pages/common/calligrawords.cheat
+  h_5939b3df63fc5f 10-22
+pages/common/cpio.cheat
+  h_5939b3df63fc5f 6-7
+pages/common/docker-container-restart.cheat
+  h_5939b3df63fc5f 1-19
+pages/common/docker-restart.cheat
+  h_5939b3df63fc5f 1-7
+pages/common/dotnet-add.cheat
+  h_5939b3df63fc5f 1-13
+pages/common/dotnet-package-add.cheat
+  h_5939b3df63fc5f 1-13
+pages/common/dotnet-reference-add.cheat
+  h_5939b3df63fc5f 1-13
+pages/common/gh-co.cheat
+  h_5939b3df63fc5f 1-7
+pages/common/git-add.cheat
+  h_5939b3df63fc5f 9-11
+pages/common/git-annotate.cheat
+  h_5939b3df63fc5f 12
+pages/common/git-commit.cheat
+  h_5939b3df63fc5f 19
+pages/common/git-pull.cheat
+  h_5939b3df63fc5f 9
+pages/common/git-show-branch.cheat
+  h_5939b3df63fc5f 28
+pages/common/glab-ci.cheat
+  h_5939b3df63fc5f 1-28
+pages/common/glab-co.cheat
+  h_5939b3df63fc5f 1-7
+pages/common/glab-label.cheat
+  h_5939b3df63fc5f 1-25
+pages/common/glab-schedule.cheat
+  h_5939b3df63fc5f 1-28
+pages/common/glab-ssh-key.cheat
+  h_5939b3df63fc5f 1-28
+pages/common/glab-variable.cheat
+  h_5939b3df63fc5f 1-28
+pages/common/hub-branch.cheat
+  h_5939b3df63fc5f 6,9-11
+pages/common/kahlan.cheat
+  h_5939b3df63fc5f 16
+pages/common/karbon.cheat
+  h_5939b3df63fc5f 1-25
+pages/common/mktorrent.cheat
+  h_5939b3df63fc5f 7,10,13,16,19
+pages/common/nmap.cheat
+  h_5939b3df63fc5f 27-28
+pages/common/npm-rebuild.cheat
+  h_5939b3df63fc5f 16
+pages/common/phpstan.cheat
+  h_5939b3df63fc5f 13
+pages/common/podman-network.cheat
+  h_5939b3df63fc5f 1-28
+pages/common/podman-volume.cheat
+  h_5939b3df63fc5f 1-19
+pages/common/presentations.cheat
+  h_5939b3df63fc5f 1-13
+pages/common/pv.cheat
+  h_5939b3df63fc5f 22
+pages/common/ssh.cheat
+  h_5939b3df63fc5f 22
+pages/common/tac.cheat
+  h_5939b3df63fc5f 18-19
+pages/common/tfenv.cheat
+  h_5939b3df63fc5f 1-25
+pages/common/tldr-lint.cheat
+  h_5939b3df63fc5f 10
+pages/common/tlmgr-init-usertree.cheat
+  h_5939b3df63fc5f 1-10
+pages/common/toe.cheat
+  h_5939b3df63fc5f 1-22
+pages/common/unexpand.cheat
+  h_5939b3df63fc5f 9
+pages/linux/7-days-to-die.cheat
+  h_5939b3df63fc5f 1-7
+pages/linux/apt-autoremove.cheat
+  h_5939b3df63fc5f 1-19
+pages/linux/apt-clean.cheat
+  h_5939b3df63fc5f 1-19
+pages/linux/apt-purge.cheat
+  h_5939b3df63fc5f 1-19
+pages/linux/apt-reinstall.cheat
+  h_5939b3df63fc5f 1-16
+pages/linux/apt-remove.cheat
+  h_5939b3df63fc5f 1-19
+pages/linux/apt-show.cheat
+  h_5939b3df63fc5f 1-16
+pages/linux/apt-update.cheat
+  h_5939b3df63fc5f 1-16
+pages/linux/arma-3.cheat
+  h_5939b3df63fc5f 1-7
+pages/linux/blkid.cheat
+  h_5939b3df63fc5f 9,12-17
+pages/linux/counter-strike-1.6.cheat
+  h_5939b3df63fc5f 1-7
+pages/linux/depmod.cheat
+  h_5939b3df63fc5f 7,10,13,16,19
+pages/linux/flatpak-remote-add.cheat
+  h_5939b3df63fc5f 1-16
+pages/linux/flatpak-remote-delete.cheat
+  h_5939b3df63fc5f 1-16
+pages/linux/flatpak-remote-ls.cheat
+  h_5939b3df63fc5f 1-25
+pages/linux/flatpak-remote-modify.cheat
+  h_5939b3df63fc5f 1-16
+pages/linux/flatpak-remotes.cheat
+  h_5939b3df63fc5f 1-22
+pages/linux/grub-mkimage.cheat
+  h_5939b3df63fc5f 1-25
+pages/linux/grub-mkstandalone.cheat
+  h_5939b3df63fc5f 1-19
+pages/linux/killing-floor.cheat
+  h_5939b3df63fc5f 1-13
+pages/linux/left-4-dead-2.cheat
+  h_5939b3df63fc5f 1-13
+pages/linux/namei.cheat
+  h_5939b3df63fc5f 7,10,13,16,19
+pages/linux/pmap.cheat
+  h_5939b3df63fc5f 16
+pages/linux/scp-secret-laboratory.cheat
+  h_5939b3df63fc5f 1-7
+pages/linux/systemd-sysinstall.cheat
+  h_5939b3df63fc5f 1-28
+pages/linux/taskset.cheat
+  h_5939b3df63fc5f 16,19
+pages/linux/ufw-insert.cheat
+  h_5939b3df63fc5f 1-19
+pages/linux/ufw-prepend.cheat
+  h_5939b3df63fc5f 1-16
+pages/linux/ufw-route.cheat
+  h_5939b3df63fc5f 1-25
+pages/linux/ukify.cheat
+  h_5939b3df63fc5f 16
+pages/linux/waydroid-shell.cheat
+  h_5939b3df63fc5f 1-16
+pages/linux/xfs_admin.cheat
+  h_5939b3df63fc5f 7,10,13,16,19
+pages/linux/xrandr.cheat
+  h_5939b3df63fc5f 7
+pages/osx/pbcopy.cheat
+  h_5939b3df63fc5f 10
+pages/windows/presentations.cheat
+  h_5939b3df63fc5f 1-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "08882e4f8a23ed12e66fd7f3d49d60a79ec237c2",
+  "prompts": {},
+  "humans": {
+    "h_5939b3df63fc5f": {
+      "author": "Lucas Garcia <lucas.garcia@glovoapp.com>"
+    }
+  }
+}
