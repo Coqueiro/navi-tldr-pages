@@ -1,0 +1,10 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/android/monkey.md
+
+% monkey, android
+
+# Run a set amount of random events against an app
+monkey -p <com_example_app> <event_count>
+
+# Add a 500 millisecond delay between events
+monkey --throttle 500 -p <com_example_app> <event_count>

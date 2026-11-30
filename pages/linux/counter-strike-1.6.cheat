@@ -1,0 +1,7 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/linux/counter-strike-1.6.md
+
+% counter-strike-1.6, linux
+
+# Start the server
+<path_to>/hlds_run -game cstrike +map <de_dust2>

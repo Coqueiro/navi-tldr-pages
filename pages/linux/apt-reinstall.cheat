@@ -1,0 +1,16 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/linux/apt-reinstall.md
+
+% apt-reinstall, linux
+
+# Reinstall one or more packages
+sudo apt reinstall {{package1 package2 ...}}
+
+# Simulate reinstalling packages without making actual changes
+apt reinstall <__s___simulate_> <package>
+
+# Automatically answer yes to all prompts during reinstallation
+sudo apt reinstall <__y___yes_> <package>
+
+# Download package files without installing them
+sudo apt reinstall <__d___download_only_> <package>

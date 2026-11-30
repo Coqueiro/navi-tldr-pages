@@ -1,0 +1,28 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/common/podman-network.md
+
+% podman-network, common
+
+# List all available networks
+podman network ls
+
+# Create a user-defined network
+podman network create <network_name>
+
+# Display detailed information about one or more networks
+podman network inspect {{network_name1 network_name2 ...}}
+
+# Connect a container to a network
+podman network connect <network_name> <container_name>
+
+# Disconnect a container from a network
+podman network disconnect <network_name> <container_name>
+
+# Remove all unused networks
+podman network prune
+
+# Remove one or more networks
+podman network rm {{network_name1 network_name2 ...}}
+
+# Check if a network exists
+podman network exists <network_name>

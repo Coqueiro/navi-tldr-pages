@@ -1,0 +1,13 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/linux/left-4-dead-2.md
+
+% left-4-dead-2, linux
+
+# Start the server with the Dead Center campaign
+<path_to>/srcds_run
+
+# Set which map to start the server with
+<path_to>/srcds_run +map <c3m1_plankcountry_c5m1_waterfront____>
+
+# Set the gamemode
+<path_to>/srcds_run +mp_gamemode <coop_versus_survival____>

@@ -1,0 +1,16 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/linux/ufw-prepend.md
+
+% ufw-prepend, linux
+
+# Simulate prepending a rule without applying it
+sudo ufw --dry-run prepend <rule>
+
+# Deny all traffic from a source address, ahead of all existing rules
+sudo ufw prepend deny from <source_address>
+
+# Deny all traffic from a subnet, ahead of all existing rules
+sudo ufw prepend deny from <192_168_0_0_24>
+
+# Reject traffic from a source address to a specific port
+sudo ufw prepend reject from <source_address> to any port <port>

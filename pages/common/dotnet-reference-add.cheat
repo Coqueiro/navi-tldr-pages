@@ -1,0 +1,13 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/common/dotnet-reference-add.md
+
+% dotnet-reference-add, common
+
+# Add a reference to the project in the current directory
+dotnet reference add <path_to_reference_csproj>
+
+# Add a reference to a specific project
+dotnet reference add <path_to_reference_csproj> --project <path_to_project_csproj>
+
+# Display help
+dotnet reference add --help

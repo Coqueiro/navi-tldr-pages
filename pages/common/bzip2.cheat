@@ -16,7 +16,7 @@ bzip2 {{[-dc|--decompress --stdout]}} <path_to_compressed_file_bz2>
 bzip2 <__t___test_> <path_to_compressed_file_bz2>
 
 # Show the compression ratio for each file processed with detailed information
-bzip2 <__v___verbose_> <path_to_compressed_files_bz2>
+bzip2 <__v___verbose_> <path_to_compressed_files>
 
 # Decompress a file overwriting existing files
 bzip2 <__f___force_> <path_to_compressed_file_bz2>

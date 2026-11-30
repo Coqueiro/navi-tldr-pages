@@ -13,7 +13,7 @@ taskset <__p___pid_> <__c___cpu_list_> <cpu_id> <process_id>
 taskset <__c___cpu_list_> <cpu_id> <command>
 
 # Start a new process with affinity for multiple non-sequential CPUs
-taskset <__c___cpu_list_> <cpu_id_1_cpu_id_2_cpu_id_3____>
+taskset <__c___cpu_list_> <cpu_id_1_cpu_id_2_cpu_id_3____> <command>
 
 # Start a new process with affinity for CPUs 1 through 4
-taskset <__c___cpu_list_> <cpu_id_1>-<cpu_id_4>
+taskset <__c___cpu_list_> <cpu_id_1>-<cpu_id_4> <command>

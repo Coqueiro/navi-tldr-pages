@@ -1,0 +1,22 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/common/toe.md
+
+% toe, common
+
+# List entries from the first terminal database directory found (usually `/usr/share/terminfo`)
+toe
+
+# List entries from all terminal database directories
+toe -a
+
+# Sort entries by name and identify the terminal database they belong to
+toe -a -s
+
+# List entries from a specific directory
+toe <path_to_terminfo_directory>
+
+# Display each terminal database directory as it is accessed
+toe -h
+
+# Display version
+toe -V

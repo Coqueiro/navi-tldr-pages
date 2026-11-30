@@ -1,0 +1,13 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/common/presentations.md
+
+% presentations, common
+
+# Launch the presentation application with a new blank document
+planmaker
+
+# Open an existing file with Presentations
+planmaker <path_to_file_prdx>
+
+# Launch Presentations with [N]o open documents
+planmaker -N

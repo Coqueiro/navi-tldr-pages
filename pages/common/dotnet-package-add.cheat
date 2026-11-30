@@ -1,0 +1,13 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/common/dotnet-package-add.md
+
+% dotnet-package-add, common
+
+# Add a package to the project in the current directory
+dotnet package add <package>
+
+# Add a package to a specific project
+dotnet package add <package> --project <path_to_project_csproj>
+
+# Display help
+dotnet package add --help

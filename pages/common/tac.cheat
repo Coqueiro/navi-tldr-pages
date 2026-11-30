@@ -15,5 +15,5 @@ tac <__s___separator_> <separator> {{path/to/file1 path/to/file2 ...}}
 # Use a specific `regex` as a separator
 tac <__r___regex_> <__s___separator_> <separator> {{path/to/file1 path/to/file2 ...}}
 
-# Use a separator before each file
-tac <__b___before_> {{path/to/file1 path/to/file2 ...}}
+# Attach the separator before instead of after each field
+tac <__b___before_> <__s___separator_> <separator> {{path/to/file1 path/to/file2 ...}}

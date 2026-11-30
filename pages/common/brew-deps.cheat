@@ -1,0 +1,28 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/common/brew-deps.md
+
+% brew-deps, common
+
+# Show the dependencies of a formula
+brew deps <formula>
+
+# Show only the dependencies declared directly in a formula
+brew deps <__1___direct_> <formula>
+
+# Show the dependencies of a formula as a tree
+brew deps --tree <formula>
+
+# Show the dependencies shared by multiple formulae
+brew deps {{formula1 formula2 ...}}
+
+# Show the dependencies of any of multiple formulae
+brew deps --union {{formula1 formula2 ...}}
+
+# Include build dependencies and mark them in the output
+brew deps --include-build --annotate <formula>
+
+# Show the dependencies of all installed formulae
+brew deps --installed
+
+# Display help
+brew deps <__h___help_>

@@ -1,0 +1,19 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/common/podman-volume.md
+
+% podman-volume, common
+
+# List local volumes
+podman volume ls
+
+# Create a named volume
+podman volume create <volume_name>
+
+# Export volume content to a `.tar` file
+podman volume export <__o___output_> <path_to_file_tar> <volume_name>
+
+# Import tarball contents into an existing podman volume
+podman volume import <volume_name> <path_to_file_tar>
+
+# Remove all unused volumes
+podman volume prune <__a___all_>

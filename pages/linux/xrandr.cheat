@@ -4,7 +4,7 @@
 % xrandr, linux
 
 # Display the current state of the system (known screens, resolutions, ...)
-xrandr <__q___query_>
+xrandr
 
 # Disable disconnected outputs and enable connected ones with default settings
 xrandr --auto

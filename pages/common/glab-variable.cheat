@@ -1,0 +1,28 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/common/glab-variable.md
+
+% glab-variable, common
+
+# List variables for the current project
+glab variable list
+
+# List variables for a specific GitLab group
+glab variable list <__g___group_> <group_name>
+
+# Display the value of a specific variable
+glab variable get <key>
+
+# Set a project variable
+glab variable set <key> "<value>"
+
+# Set a masked and protected variable for a specific environment scope
+glab variable set <key> "<value>" <__m___masked_> <__p___protected_> <__s___scope_> "<scope>"
+
+# Set a variable with a specific type (defaults to `env_var`)
+glab variable set <key> "<value>" <__t___type_> <env_var_file>
+
+# Export project variables as `KEY=VALUE` pairs
+glab variable export <__F___output_> env
+
+# Delete a project variable
+glab variable delete <key>

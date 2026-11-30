@@ -1,0 +1,10 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/common/tlmgr-init-usertree.md
+
+% tlmgr-init-usertree, common
+
+# Initialize a user-specific TeX Live tree at the default location (`$TEXMFHOME`)
+tlmgr init-usertree
+
+# Initialize a user-specific TeX Live tree in a specific directory
+tlmgr init-usertree --usertree <path_to_directory>

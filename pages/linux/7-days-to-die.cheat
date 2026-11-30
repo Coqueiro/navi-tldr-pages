@@ -1,0 +1,7 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/linux/7-days-to-die.md
+
+% 7-days-to-die, linux
+
+# Start the server
+<path_to>/startserver.sh -configfile=<serverconfig_xml>

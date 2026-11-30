@@ -1,0 +1,19 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/linux/apt-autoremove.md
+
+% apt-autoremove, linux
+
+# Remove all packages that were automatically installed and are no longer needed
+sudo apt autoremove
+
+# Remove unused packages and their configuration files (keeps user configs in `/home`)
+sudo apt autoremove --purge
+
+# Remove a specific package and its unused dependencies
+sudo apt autoremove <package>
+
+# Simulate removing packages without making actual changes
+apt autoremove <__s___simulate_>
+
+# Automatically answer yes to all prompts during package removal
+sudo apt autoremove <__y___yes_>

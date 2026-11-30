@@ -1,0 +1,19 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/linux/apt-purge.md
+
+% apt-purge, linux
+
+# Remove a package and its configuration files
+sudo apt purge <package>
+
+# Remove one or more packages and their configuration files
+sudo apt purge {{package1 package2 ...}}
+
+# Remove a package along with its configuration files and unused dependencies
+sudo apt purge --autoremove <package>
+
+# Simulate purging packages without making actual changes
+apt purge <__s___simulate_> <package>
+
+# Automatically answer yes to all prompts during package removal
+sudo apt purge <__y___yes_> <package>

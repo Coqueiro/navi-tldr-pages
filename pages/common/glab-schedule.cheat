@@ -1,0 +1,28 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/common/glab-schedule.md
+
+% glab-schedule, common
+
+# List pipeline schedules for the current repository
+glab schedule list
+
+# List pipeline schedules for a specific repository
+glab schedule list <__R___repo_> <owner>/<repository>
+
+# Create a new pipeline schedule
+glab schedule create --cron "<cron_pattern>" --description "<description>" --ref "<branch>"
+
+# Create a pipeline schedule with variables
+glab schedule create --cron "<cron_pattern>" --description "<description>" --ref "<branch>" --variable "<key>:<value>"
+
+# Trigger a pipeline schedule to run immediately
+glab schedule run <schedule_id>
+
+# Update the cron interval of a pipeline schedule
+glab schedule update <schedule_id> --cron "<cron_pattern>"
+
+# Enable or disable a pipeline schedule
+glab schedule update <schedule_id> --active=<true_false>
+
+# Delete a pipeline schedule
+glab schedule delete <schedule_id>

@@ -13,7 +13,7 @@ npm <_rb_rebuild_>
 npm <_rb_rebuild_> --verbose
 
 # Rebuild a package in a specific directory
-npm <_rb_rebuild_> --prefix <path_to_dir> <package>
+npm <_rb_rebuild_> --prefix <path_to_directory> <package>
 
 # Rebuild without using the npm cache
 npm <_rb_rebuild_> --no-cache

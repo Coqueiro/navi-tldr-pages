@@ -1,0 +1,19 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/common/docker-container-restart.md
+
+% docker-container-restart, common
+
+# Restart a container
+docker {{[restart|container restart]}} <container>
+
+# Restart multiple containers
+docker {{[restart|container restart]}} {{container1 container2 ...}}
+
+# Restart a container, waiting a specific number of seconds before forcibly killing it
+docker {{[restart|container restart]}} <__t___timeout_> <seconds> <container>
+
+# Restart a container, sending a specific signal to stop it
+docker {{[restart|container restart]}} <__s___signal_> <signal> <container>
+
+# Display help
+docker {{[restart|container restart]}} --help

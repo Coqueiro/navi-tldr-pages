@@ -7,7 +7,19 @@
 calligrasheets
 
 # Open a specific spreadsheet
-calligrasheets <path_to_spreadsheet>
+calligrasheets <path_to_file_ods>
+
+# Create a new document from a template file
+calligrasheets --new <path_to_file_ods>
+
+# Launch Calligra Sheets with an interactive dialog to print the document
+calligrasheets <path_to_file_ods> --print
+
+# Launch Calligra Sheets with an interactive dialog to export the document to PDF
+calligrasheets <path_to_file_ods> --export-pdf
+
+# Launch Calligra Sheets and export document to PDF to a specific file
+calligrasheets <path_to_input_ods> --export-pdf --export-filename <path_to_output_pdf>
 
 # Display help or version
 calligrasheets --<help_version>

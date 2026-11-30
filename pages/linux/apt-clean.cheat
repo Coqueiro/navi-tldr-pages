@@ -1,0 +1,19 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/linux/apt-clean.md
+
+% apt-clean, linux
+
+# Remove all downloaded package files from the local cache
+sudo apt clean
+
+# Simulate clearing the package cache without deleting files
+apt clean <__s___simulate_>
+
+# Clear package files quietly, producing output suitable for logging
+sudo apt clean <__q___quiet_>
+
+# Clear package files using a custom configuration file
+sudo apt clean <__c___config_file_> <path_to_apt_conf>
+
+# Clear package files from a specific cache directory
+sudo apt clean -o <Dir__Cache__Archives>=<path_to_directory>

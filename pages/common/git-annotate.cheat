@@ -9,5 +9,5 @@ git annotate <path_to_file>
 # Print a file with the author email and commit hash prepended to each line
 git annotate <__e___show_email_> <path_to_file>
 
-# Print only rows that match a `regex`
+# Print only the lines of the function whose name matches a `regex`
 git annotate -L :<regex> <path_to_file>

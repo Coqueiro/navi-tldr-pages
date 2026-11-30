@@ -1,0 +1,25 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/common/karbon.md
+
+% karbon, common
+
+# Launch the drawing application
+karbon
+
+# Open a specific drawing
+karbon <path_to_file_svg>
+
+# Create a new document from a template file
+karbon --new <path_to_file_svg>
+
+# Launch Calligra Stage with an interactive dialog to print the document
+karbon <path_to_file_svg> --print
+
+# Launch Calligra Stage with an interactive dialog to export the document to PDF
+karbon <path_to_file_svg> --export-pdf
+
+# Launch Calligra Stage and export document to PDF to a specific file
+karbon <path_to_input_svg> --export-pdf --export-filename <path_to_output_pdf>
+
+# Display help or version
+karbon --<help_version>

@@ -1,0 +1,16 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/linux/apt-update.md
+
+% apt-update, linux
+
+# Update the list of available packages and versions
+sudo apt update
+
+# Update package lists in quiet mode, suppressing progress output
+sudo apt update <__q___quiet_>
+
+# Update package lists using a specific configuration file
+sudo apt update <__c___config_file_> <path_to_file_conf>
+
+# Display the URIs of the package lists without downloading them
+apt update --print-uris

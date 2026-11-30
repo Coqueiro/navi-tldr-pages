@@ -6,7 +6,7 @@
 # Convert blanks in each file to tabs, writing to `stdout`
 unexpand <path_to_file>
 
-# Convert blanks to tabs, reading from `stdout`
+# Convert blanks to tabs, reading from `stdin`
 unexpand
 
 # Convert all blanks, instead of just initial blanks

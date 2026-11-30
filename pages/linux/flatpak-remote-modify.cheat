@@ -1,0 +1,16 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/linux/flatpak-remote-modify.md
+
+% flatpak-remote-modify, linux
+
+# Change the URL of a remote repository
+flatpak remote-modify --url <remote_url> <remote_name>
+
+# Disable a remote repository
+flatpak remote-modify --disable <remote_name>
+
+# Enable a remote repository
+flatpak remote-modify --enable <remote_name>
+
+# Disable a remote repository in the per-user configuration
+flatpak remote-modify <__u___user_> --disable <remote_name>

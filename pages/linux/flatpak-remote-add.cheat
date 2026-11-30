@@ -1,0 +1,16 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/linux/flatpak-remote-add.md
+
+% flatpak-remote-add, linux
+
+# Add a remote repository
+flatpak remote-add <remote_name> <remote_url>
+
+# Add a remote repository only if it does not exist yet
+flatpak remote-add --if-not-exists <remote_name> <remote_url>
+
+# Add a remote repository for the current user only
+flatpak remote-add <__u___user_> <remote_name> <remote_url>
+
+# Add a remote repository from a `.flatpakrepo` file or URL
+flatpak remote-add <remote_name> <path_to_file_flatpakrepo_https___example_com_file_flatpakrepo>

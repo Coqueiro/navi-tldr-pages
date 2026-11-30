@@ -13,7 +13,7 @@ ukify build --linux <path_to_vmlinuz> --initrd <path_to_initrd1_img> --initrd <p
 ukify build --linux <path_to_vmlinuz> --initrd <path_to_initrd_img> --cmdline "<root_UUID_xxxx>" --output <path_to_output_efi>
 
 # Build a UKI including CPU microcode
-ukify build --linux <path_to_vmlinuz> --initrd <path_to_initrd_img> --microcode <path_to_microcode_img> --cmdline "<root_UUID_xxxx>"
+ukify build --linux <path_to_vmlinuz> --initrd <path_to_initrd_img> --cmdline "<root_UUID_xxxx> --microcode <path_to_microcode_img>"
 
 # Sign the UKI for Secure Boot
 ukify build --linux <path_to_vmlinuz> --initrd <path_to_initrd_img> --cmdline "<root_UUID_xxxx>" --secureboot-private-key <path_to_private_key_pem> --secureboot-certificate <path_to_certificate_pem>

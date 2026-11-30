@@ -16,7 +16,7 @@ bzip3 {{[-dc|--decode --stdout]}} <path_to_compressed_file_bz3>
 bzip3 <__t___test_> <path_to_compressed_file_bz3>
 
 # Show the compression ratio for each file processed with detailed information
-bzip3 <__v___verbose_> <path_to_compressed_files_bz3>
+bzip3 <__v___verbose_> <path_to_compressed_files>
 
 # Decompress a file overwriting existing files
 bzip3 <__d___decode_> <__f___force_> <path_to_compressed_file_bz3>

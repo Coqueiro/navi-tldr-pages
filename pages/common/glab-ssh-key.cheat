@@ -1,0 +1,28 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/common/glab-ssh-key.md
+
+% glab-ssh-key, common
+
+# List SSH keys for the currently authenticated user
+glab ssh-key list
+
+# List SSH keys including their numeric IDs
+glab ssh-key list --show-id
+
+# Add an SSH key from a public key file with a title
+glab ssh-key add <path_to_key_pub> <__t___title_> "<title>"
+
+# Add an SSH key from `stdin` with a title
+glab ssh-key add <__t___title_> "<title>"
+
+# Add an SSH key with a specific usage type (defaults to `auth_and_signing`)
+glab ssh-key add <path_to_key_pub> <__t___title_> "<title>" <__u___usage_type_> <auth_signing_auth_and_signing>
+
+# Add an SSH key with an expiration date (ISO 8601 format)
+glab ssh-key add <path_to_key_pub> <__t___title_> "<title>" <__e___expires_at_> "<YYYY_MM_DD>"
+
+# View details of a specific SSH key by its numeric ID
+glab ssh-key get <key_id>
+
+# Delete an SSH key from the authenticated user's account by its numeric ID
+glab ssh-key delete <key_id>

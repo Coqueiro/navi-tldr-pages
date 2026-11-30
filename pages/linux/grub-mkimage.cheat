@@ -1,0 +1,25 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/linux/grub-mkimage.md
+
+% grub-mkimage, linux
+
+# Create a GRUB image for a UEFI system, including specific modules
+grub-mkimage <__O___format_> <x86_64_efi> <__p___prefix_> <_boot_grub> <__o___output_> <path_to_grub_efi> {{part_gpt ext2}}
+
+# Create a core image for a BIOS system, including the specified modules
+grub-mkimage <__O___format_> <i386_pc> <__p___prefix_> <_boot_grub> <__o___output_> <path_to_core_img> {{biosdisk part_msdos ext2}}
+
+# Embed a configuration file in the image
+grub-mkimage <__O___format_> <x86_64_efi> <__p___prefix_> <_boot_grub> <__c___config_> <path_to_embedded_cfg> <__o___output_> <path_to_grub_efi> {{part_gpt ext2}}
+
+# Use GRUB images and modules from a specific directory
+grub-mkimage <__d___directory_> <_usr_lib_grub_x86_64_efi> <__O___format_> <x86_64_efi> <__p___prefix_> <_boot_grub> <__o___output_> <path_to_grub_efi> {{part_gpt ext2}}
+
+# Print verbose messages while creating the image
+grub-mkimage <__v___verbose_> <__O___format_> <x86_64_efi> <__p___prefix_> <_boot_grub> <__o___output_> <path_to_grub_efi> {{part_gpt ext2}}
+
+# Display help
+grub-mkimage <______help_>
+
+# Display version
+grub-mkimage <__V___version_>

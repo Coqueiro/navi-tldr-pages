@@ -1,0 +1,16 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/linux/waydroid-shell.md
+
+% waydroid-shell, linux
+
+# Start an interactive shell in the container
+sudo waydroid shell
+
+# Run a command in the container
+sudo waydroid shell -- <command>
+
+# Start a shell as a specific user ID
+sudo waydroid shell <__u___uid_> <user_id>
+
+# List documented Android shell commands
+tldr <__p___platform_> android <__l___list_>

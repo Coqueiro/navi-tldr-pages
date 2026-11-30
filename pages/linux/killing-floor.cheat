@@ -1,0 +1,13 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/linux/killing-floor.md
+
+% killing-floor, linux
+
+# Start the server
+<path_to>/ucc-bin server <KF_bioticslab_rom>
+
+# Set the maximum player count
+<path_to>/ucc-bin server <KF_bioticslab_rom>?MaxPlayers=<6>
+
+# Enable VAC protection
+<path_to>/ucc-bin server <KF_bioticslab_rom>?VACSecured=true

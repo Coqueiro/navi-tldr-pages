@@ -7,7 +7,19 @@
 calligrastage
 
 # Open a specific presentation
-calligrastage <path_to_presentation>
+calligrastage <path_to_file_odp>
+
+# Create a new document from a template file
+calligrastage --new <path_to_file_odp>
+
+# Launch Calligra Stage with an interactive dialog to print the document
+calligrastage <path_to_file_odp> --print
+
+# Launch Calligra Stage with an interactive dialog to export the document to PDF
+calligrastage <path_to_file_odp> --export-pdf
+
+# Launch Calligra Stage and export document to PDF to a specific file
+calligrastage <path_to_input_odp> --export-pdf --export-filename <path_to_output_pdf>
 
 # Display help or version
 calligrastage --<help_version>

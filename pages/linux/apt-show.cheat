@@ -1,0 +1,16 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/linux/apt-show.md
+
+% apt-show, linux
+
+# Show detailed information about a package
+apt show <package>
+
+# Show detailed information about multiple packages
+apt show {{package1 package2 ...}}
+
+# Show detailed information about a specific version of a package
+apt show <package>=<version>
+
+# Show information about all available versions of a package
+apt show <__a___all_versions_> <package>

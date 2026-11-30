@@ -1,0 +1,25 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/common/tfenv.md
+
+% tfenv, common
+
+# Install/uninstall a specific version
+tfenv <install_uninstall> <terraform_version>
+
+# Install the latest version matching a `regex`
+tfenv install latest:<regex>
+
+# Install the minimum version required by Terraform configuration files in the current directory
+tfenv install min-required
+
+# Switch to a version and set it as default
+tfenv use <terraform_version>
+
+# List available remote versions
+tfenv list-remote
+
+# List installed versions
+tfenv list
+
+# Pin the currently used version in `.terraform-version`
+tfenv pin

@@ -13,4 +13,4 @@ kahlan --config=<path_to_configuration_file>
 kahlan --reporter=<dot_bar_json_tap_verbose>
 
 # Run specifications with code coverage (detail can be between 0 and 4)
-kahlan --coverage=<1__4>
+kahlan --coverage=<0__4>

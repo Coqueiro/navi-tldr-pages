@@ -1,0 +1,22 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/linux/flatpak-remotes.md
+
+% flatpak-remotes, linux
+
+# List configured remotes for both user and system installations
+flatpak remotes
+
+# List remotes with all their details
+flatpak remotes <__d___show_details_>
+
+# List remotes including disabled ones
+flatpak remotes --show-disabled
+
+# List remotes of the current user installation only
+flatpak remotes <__u___user_>
+
+# Show specific columns of information
+flatpak remotes --columns <name_url_priority____>
+
+# List the available columns
+flatpak remotes --columns help

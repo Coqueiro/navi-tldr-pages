@@ -6,7 +6,7 @@
 # Download changes from default remote repository and merge it
 git pull
 
-# Download changes from default remote repository and use fast-forward
+# Download changes from default remote repository and rebase local commits on top of them
 git pull <__r___rebase_>
 
 # Download changes from a specific remote repository

@@ -1,0 +1,28 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/linux/systemd-sysinstall.md
+
+% systemd-sysinstall, linux
+
+# Start the interactive installer and choose the target disk when prompted
+sudo systemd-sysinstall
+
+# Install to a specific disk
+sudo systemd-sysinstall <_dev_sdX>
+
+# Erase the target disk and install without asking for confirmation
+sudo systemd-sysinstall --erase yes --confirm no <_dev_sdX>
+
+# Register the boot loader in the firmware boot menu
+sudo systemd-sysinstall --variables yes <_dev_sdX>
+
+# Install a specific unified kernel image (UKI) instead of the currently booted one
+sudo systemd-sysinstall --kernel <path_to_kernel_efi> <_dev_sdX>
+
+# Pass the root user's SSH authorized keys to the installed system
+sudo systemd-sysinstall --load-credential ssh.authorized_keys.root:<path_to_file> <_dev_sdX>
+
+# Display help
+systemd-sysinstall <__h___help_>
+
+# Display version
+systemd-sysinstall --version

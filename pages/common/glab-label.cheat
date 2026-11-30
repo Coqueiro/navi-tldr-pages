@@ -1,0 +1,25 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/common/glab-label.md
+
+% glab-label, common
+
+# List labels for the current repository
+glab label <_ls_list_>
+
+# List labels for a specific repository
+glab label list <__R___repo_> <owner>/<repository>
+
+# List labels for a specific group
+glab label list <__g___group_> <group_name>
+
+# Create a new label with a name and color (name or hex code, defaults to `#428BCA`)
+glab label create <__n___name_> <name> <__c___color_> "<color>"
+
+# Create a new label with a description
+glab label create <__n___name_> <name> <__d___description_> "<description>"
+
+# Update a label's name and description by its numeric ID
+glab label edit <__l___label_id_> <label_id> <__n___new_name_> <new_name> <__d___description_> "<description>"
+
+# Delete a label from the current repository
+glab label delete <name>

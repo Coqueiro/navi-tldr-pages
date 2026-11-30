@@ -1,0 +1,19 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/linux/ufw-insert.md
+
+% ufw-insert, linux
+
+# Simulate inserting a rule without applying it
+sudo ufw --dry-run insert <number> <rule>
+
+# Insert a rule denying traffic from a source address at the top of the ruleset
+sudo ufw insert 1 deny from <source_address>
+
+# Insert a rule allowing traffic for a protocol on a port at a specific position
+sudo ufw insert <number> allow <port>/<protocol>
+
+# Insert a rule rejecting traffic from a subnet to a port
+sudo ufw insert <number> reject from <192_168_0_0_24> to any port <port>
+
+# Insert a rate limiting rule at a specific position
+sudo ufw insert <number> limit <22>/<tcp>

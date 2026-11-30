@@ -1,0 +1,19 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/linux/grub-mkstandalone.md
+
+% grub-mkstandalone, linux
+
+# Create a standalone GRUB image for a UEFI system, embedding a configuration file
+grub-mkstandalone <__O___format_> <x86_64_efi> <__o___output_> <path_to_grub_efi> "boot/grub/grub.cfg=<path_to_grub_cfg>"
+
+# Pre-load specific modules
+grub-mkstandalone <__O___format_> <x86_64_efi> --modules "{{part_gpt ext2}}" --output <path_to_grub_efi> "boot/grub/grub.cfg=<path_to_grub_cfg>"
+
+# Print verbose messages while creating the image
+grub-mkstandalone <__v___verbose_> <__O___format_> <x86_64_efi> <__o___output_> <path_to_grub_efi> "boot/grub/grub.cfg=<path_to_grub_cfg>"
+
+# Display help
+grub-mkstandalone <______help_>
+
+# Display version
+grub-mkstandalone <__V___version_>

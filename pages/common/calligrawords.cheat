@@ -7,7 +7,19 @@
 calligrawords
 
 # Open a specific document
-calligrawords <path_to_document>
+calligrawords <path_to_file_odt>
+
+# Create a new document from a template file
+calligrawords --new <path_to_file_odt>
+
+# Launch Calligra Words with an interactive dialog to print the document
+calligrawords <path_to_file_odt> --print
+
+# Launch Calligra Words with an interactive dialog to export the document to PDF
+calligrawords <path_to_file_odt> --export-pdf
+
+# Launch Calligra Words and export document to PDF to a specific file
+calligrawords <path_to_input_odt> --export-pdf --export-filename <path_to_output_pdf>
 
 # Display help or version
 calligrawords --<help_version>
