@@ -1,0 +1,122 @@
+pages/common/aws-dms.cheat
+  h_5939b3df63fc5f 1-28
+pages/common/bcftools-index.cheat
+  h_5939b3df63fc5f 1-22
+pages/common/bcftools-norm.cheat
+  h_5939b3df63fc5f 1-22
+pages/common/bcftools-query.cheat
+  h_5939b3df63fc5f 1-22
+pages/common/bcftools-stats.cheat
+  h_5939b3df63fc5f 1-25
+pages/common/bcftools-view.cheat
+  h_5939b3df63fc5f 1-28
+pages/common/blender.cheat
+  h_5939b3df63fc5f 16
+pages/common/docker-buildx-history.cheat
+  h_5939b3df63fc5f 1-28
+pages/common/docker-buildx-imagetools.cheat
+  h_5939b3df63fc5f 1-28
+pages/common/eza.cheat
+  h_5939b3df63fc5f 19
+pages/common/gh-auth.cheat
+  h_5939b3df63fc5f 21
+pages/common/git-reflog.cheat
+  h_5939b3df63fc5f 14-16
+pages/common/git-show.cheat
+  h_5939b3df63fc5f 12
+pages/common/glab-config.cheat
+  h_5939b3df63fc5f 1-28
+pages/common/glab-snippet.cheat
+  h_5939b3df63fc5f 1-22
+pages/common/grafana-cli-admin.cheat
+  h_5939b3df63fc5f 7,10,13
+pages/common/grafana-cli-plugins.cheat
+  h_5939b3df63fc5f 1-28
+pages/common/grafana-cli.cheat
+  h_5939b3df63fc5f 7,10,13,16
+pages/common/lwp-request.cheat
+  h_5939b3df63fc5f 13
+pages/common/openssl.cheat
+  h_5939b3df63fc5f 7
+pages/common/podman-exec.cheat
+  h_5939b3df63fc5f 1-22
+pages/common/podman-logs.cheat
+  h_5939b3df63fc5f 1-25
+pages/common/podman-rm.cheat
+  h_5939b3df63fc5f 1-25
+pages/common/rsync.cheat
+  h_5939b3df63fc5f 25,28
+pages/common/terraform-force-unlock.cheat
+  h_5939b3df63fc5f 1-10
+pages/common/terraform-state.cheat
+  h_5939b3df63fc5f 1-22
+pages/common/terraform-test.cheat
+  h_5939b3df63fc5f 1-22
+pages/common/tripwire.cheat
+  h_5939b3df63fc5f 1-22
+pages/linux/aur.cheat
+  h_5939b3df63fc5f 27
+pages/linux/blkdiscard.cheat
+  h_5939b3df63fc5f 7,10,13
+pages/linux/bootctl.cheat
+  h_5939b3df63fc5f 26-28
+pages/linux/cryptsetup.cheat
+  h_5939b3df63fc5f 7,10,13,16,19,22
+pages/linux/dont-starve-together.cheat
+  h_5939b3df63fc5f 1-7
+pages/linux/dropbearkey.cheat
+  h_5939b3df63fc5f 7,10,13
+pages/linux/firewall-cmd.cheat
+  h_5939b3df63fc5f 10
+pages/linux/flatpak-permissions.cheat
+  h_5939b3df63fc5f 1-13
+pages/linux/flatpak-pin.cheat
+  h_5939b3df63fc5f 1-16
+pages/linux/flatpak-repair.cheat
+  h_5939b3df63fc5f 1-16
+pages/linux/garrys-mod.cheat
+  h_5939b3df63fc5f 1-16
+pages/linux/homectl.cheat
+  h_5939b3df63fc5f 25
+pages/linux/http_load.cheat
+  h_5939b3df63fc5f 7,10,13,16
+pages/linux/kbd_mode.cheat
+  h_5939b3df63fc5f 1-25
+pages/linux/kbdinfo.cheat
+  h_5939b3df63fc5f 1-25
+pages/linux/lvreduce.cheat
+  h_5939b3df63fc5f 7,10
+pages/linux/lvscan.cheat
+  h_5939b3df63fc5f 9-10
+pages/linux/lxd.cheat
+  h_5939b3df63fc5f 1-28
+pages/linux/parted.interactive.cheat
+  h_5939b3df63fc5f 16,19
+pages/linux/phpdismod.cheat
+  h_5939b3df63fc5f 7,10
+pages/linux/qm-guest-exec.cheat
+  h_5939b3df63fc5f 13
+pages/linux/virt-admin.cheat
+  h_5939b3df63fc5f 1-22
+pages/linux/virt-convert.cheat
+  h_5939b3df63fc5f 1-16
+pages/linux/virt-install.cheat
+  h_5939b3df63fc5f 7,10,16
+pages/linux/wmctrl.cheat
+  h_5939b3df63fc5f 6,9-11,15,18,26-28
+pages/osx/log.cheat
+  h_5939b3df63fc5f 6-17,21,24-25
+pages/windows/more.cheat
+  h_5939b3df63fc5f 19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "731d3544627374dc36c819436d7f809a8ed00524",
+  "prompts": {},
+  "humans": {
+    "h_5939b3df63fc5f": {
+      "author": "Lucas Garcia <lucas.garcia@glovoapp.com>"
+    }
+  }
+}
