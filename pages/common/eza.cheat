@@ -16,7 +16,7 @@ eza {{[-al|--all --long]}}
 eza <__r___reverse_> <__s___sort_> <size>
 
 # Display a tree of files, three levels deep
-eza {{[-lT|--long --tree]}} <__L___level_> <3>
+eza {{[-lT|--long --tree]}} <__L___level_> 3
 
 # List files sorted by modification date (oldest first)
 eza <__l___long_> <__s___sort_> <modified>

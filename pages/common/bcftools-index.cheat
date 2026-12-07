@@ -1,0 +1,22 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/common/bcftools-index.md
+
+% bcftools-index, common
+
+# Create a CSI index (`.csi`) for a compressed VCF or BCF file
+bcftools index <path_to_input_vcf_gz>
+
+# Create a TBI index (`.tbi`) for a compressed VCF file
+bcftools index <__t___tbi_> <path_to_input_vcf_gz>
+
+# Overwrite an existing index
+bcftools index <__f___force_> <path_to_input_vcf_gz>
+
+# Write the index to a specific file
+bcftools index <__o___output_> <path_to_index_csi> <path_to_input_vcf_gz>
+
+# Print the number of records per contig using an existing index
+bcftools index <__s___stats_> <path_to_input_vcf_gz>
+
+# Print the total number of records using an existing index
+bcftools index <__n___nrecords_> <path_to_input_vcf_gz>

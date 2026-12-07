@@ -1,0 +1,22 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/common/podman-exec.md
+
+% podman-exec, common
+
+# Open an interactive shell inside a running container
+podman exec {{[-it|--interactive --tty]}} <container_name> <sh>
+
+# Run a command in the background (detached) inside a running container
+podman exec <__d___detach_> <container_name> <command>
+
+# Run a command in a specific working directory
+podman exec {{[-it|--interactive --tty]}} <__w___workdir_> <path_to_directory> <container_name> <command>
+
+# Run a command as a specific user
+podman exec <__u___user_> <user> <container_name> <command>
+
+# Run a command with an environment variable set
+podman exec <__e___env_> <variable_name>=<value> <container_name> <command>
+
+# Run a command in the latest created container (not available on macOS and Windows)
+podman exec <__l___latest_> <command>

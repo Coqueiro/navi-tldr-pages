@@ -1,0 +1,22 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/common/tripwire.md
+
+% tripwire, common
+
+# Initialize the database using the configured policy
+sudo tripwire {{[-m i|--init]}}
+
+# Check monitored files and directories for changes
+sudo tripwire {{[-m c|--check]}}
+
+# Check a specific file or directory listed in the policy
+sudo tripwire {{[-m c|--check]}} <path_to_file_or_directory>
+
+# Update the database using an integrity report
+sudo tripwire {{[-m u|--update]}} <__r___twrfile_> <path_to_report_twr>
+
+# Update the policy using a text policy file
+sudo tripwire {{[-m p|--update-policy]}} <path_to_policy_txt>
+
+# Display help
+tripwire --help

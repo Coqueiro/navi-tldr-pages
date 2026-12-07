@@ -1,0 +1,22 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/common/terraform-test.md
+
+% terraform-test, common
+
+# Run all tests in the current configuration
+terraform test
+
+# Run tests from a specific directory
+terraform test -test-directory <path_to_directory>
+
+# Run only tests in a specific test file
+terraform test -filter <path_to_test_file_tftest_hcl>
+
+# Output test results in JSON format
+terraform test -json
+
+# Generate a test report in JUnit XML format
+terraform test -junit-xml <path_to_results_xml>
+
+# Display the plan or state for each test run
+terraform test -verbose

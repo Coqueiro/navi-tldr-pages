@@ -1,0 +1,16 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/linux/garrys-mod.md
+
+% garrys-mod, linux
+
+# Start the server
+<path_to>/srcds_run
+
+# Start a server with a specific map
+<path_to>/srcds_run +map <gm_flatgrass>
+
+# Set the maximum player count
+<path_to>/srcds_run +maxplayers <12>
+
+# Start the server with a Game Server Login Token
+<path_to>/srcds_run +sv_setsteamaccount <token>

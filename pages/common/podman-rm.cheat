@@ -1,0 +1,25 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/common/podman-rm.md
+
+% podman-rm, common
+
+# Remove one or more stopped containers
+podman rm {{container_name1 container_name2 ...}}
+
+# Force remove a running or paused container
+podman rm <__f___force_> <container_name>
+
+# Remove a container and its anonymous volumes
+podman rm <__v___volumes_> <container_name>
+
+# Remove a container and all containers that depend on it
+podman rm --depend <container_name>
+
+# Remove all exited containers
+podman rm --filter status=exited
+
+# Force remove all containers, regardless of their state
+podman rm <__f___force_> <__a___all_>
+
+# Remove containers without failing if they do not exist
+podman rm <__i___ignore_> {{container_name1 container_name2 ...}}

@@ -1,0 +1,28 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/linux/lxd.md
+
+% lxd, linux
+
+# Initialize LXD interactively
+sudo lxd init
+
+# Initialize LXD with a default configuration
+sudo lxd init --minimal
+
+# Initialize LXD non-interactively from a preseed file
+sudo lxd init --preseed <<path_to_preseed_yaml>
+
+# Start the daemon and allow members of a specific group to talk to it
+sudo lxd --group <group>
+
+# Wait until the daemon is ready to handle requests
+sudo lxd waitready
+
+# Stop all instances and shut down the daemon
+sudo lxd shutdown
+
+# Display help
+lxd <__h___help_>
+
+# Display version
+lxd --version

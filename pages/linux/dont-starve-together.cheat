@@ -1,0 +1,7 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/linux/dont-starve-together.md
+
+% dont-starve-together, linux
+
+# Start the server in LAN mode
+<path_to>/dontstarve_dedicated_server_nullrenderer_x64 -lan

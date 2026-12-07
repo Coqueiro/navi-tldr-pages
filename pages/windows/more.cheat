@@ -16,7 +16,7 @@ more <path_to_file> /t<spaces>
 more <path_to_file> /c
 
 # Display the output starting at line 5
-more <path_to_file> +<5>
+more <path_to_file> +5
 
 # Enable extended interactive mode (see help for usage)
 more <path_to_file> /e

@@ -18,7 +18,7 @@ gh auth logout
 # Log in with a specific GitHub Enterprise Server
 gh auth login <__h___hostname_> <github_example_com>
 
-# Refresh the session to ensure authentication credentials have the correct minimum scopes (removes additional scopes requested previously)
+# Refresh stored credentials while keeping previously added scopes
 gh auth refresh
 
 # Expand the permission scopes

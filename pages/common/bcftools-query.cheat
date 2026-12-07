@@ -1,0 +1,22 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/common/bcftools-query.md
+
+% bcftools-query, common
+
+# Print the chromosome, position, reference allele, and alternate alleles of each site
+bcftools query <__f___format_> '%CHROM\t%POS\t%REF\t%ALT\n' <path_to_input_vcf_gz>
+
+# Print the genotype of every sample at each site
+bcftools query <__f___format_> '%CHROM\t%POS[\t%GT]\n' <path_to_input_vcf_gz>
+
+# Print a header line naming the output columns
+bcftools query <__H___print_header_> <__f___format_> '%CHROM\t%POS[\t%GT]\n' <path_to_input_vcf_gz>
+
+# List the sample names in a file
+bcftools query <__l___list_samples_> <path_to_input_vcf_gz>
+
+# Print fields only for sites matching an expression
+bcftools query <__i___include_> '<INFO_DP_20>' <__f___format_> '%CHROM\t%POS\t%INFO/DP\n' <path_to_input_vcf_gz>
+
+# Print fields for specific samples in a specific region of an indexed file
+bcftools query <__r___regions_> <chr1_10000_20000> <__s___samples_> <sample1_sample2____> <__f___format_> '%POS[\t%GT]\n' <path_to_input_vcf_gz>

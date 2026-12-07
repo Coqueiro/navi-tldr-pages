@@ -24,5 +24,5 @@ aur sync <__C___clean_> <package>
 # Install a package without viewing changes in Vim and do not confirm dependency installation
 aur sync --noview <__n___noconfirm_> <package>
 
-# Remove a package form the repository metadata (does not remove the package file itself)
+# Remove a package from the repository metadata (does not remove the package file itself)
 repo-remove <path_to_database_db_tar_gz> <package>

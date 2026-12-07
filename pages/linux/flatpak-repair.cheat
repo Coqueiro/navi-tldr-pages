@@ -1,0 +1,16 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/linux/flatpak-repair.md
+
+% flatpak-repair, linux
+
+# Repair the system-wide installation
+sudo flatpak repair
+
+# Repair the current user installation
+flatpak repair <__u___user_>
+
+# Only report problems without making any changes
+flatpak repair --dry-run
+
+# Reinstall all applications and runtimes
+sudo flatpak repair --reinstall-all

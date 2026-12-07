@@ -6,11 +6,8 @@
 # List all logical volumes
 sudo lvscan
 
-# List only active logical volumes
-sudo lvscan --active
-
-# List only inactive logical volumes
-sudo lvscan --inactive
+# List logical volumes, including internal ones such as mirror components
+sudo lvscan <__a___all_>
 
 # Display logical volumes in JSON format
 sudo lvscan --reportformat json

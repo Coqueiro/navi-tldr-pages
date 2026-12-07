@@ -9,7 +9,7 @@ git show
 # Show information about a specific commit, tag, or branch (such as `HEAD` for the latest commit)
 git show <commit_tag_branch>
 
-# Show only the list of added, renamed, or deleted files
+# Show a summary of changes in a specific commit
 git show --summary <commit>
 
 # Ignore whitespace when comparing lines

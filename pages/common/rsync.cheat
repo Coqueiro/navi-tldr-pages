@@ -22,7 +22,7 @@ rsync <__r___recursive_> <path_to_source>/ <path_to_destination>
 rsync {{[-auL|--archive --update --copy-links]}} <path_to_source> <path_to_destination>
 
 # Transfer a directory from a remote host running `rsyncd` and delete files on the destination that do not exist on the source
-rsync <__r___recursive_> --delete rsync://<host>:<path_to_source> <path_to_destination>
+rsync <__r___recursive_> --delete rsync://<host>/<path_to_source> <path_to_destination>
 
 # Transfer a file over SSH using a different port than the default (22) and show global progress
-rsync <__e___rsh_> 'ssh -p <port>' --info=progress2 <host>:<path_to_source> <path_to_destination>
+rsync <__e___rsh_> 'ssh -p <port>' --info progress2 <host>:<path_to_source> <path_to_destination>

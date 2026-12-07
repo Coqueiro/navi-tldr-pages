@@ -1,0 +1,25 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/common/bcftools-stats.md
+
+% bcftools-stats, common
+
+# Generate statistics for a file and save them
+bcftools stats <path_to_input_vcf_gz> > <path_to_stats_txt>
+
+# Display the summary numbers (samples, records, SNPs, indels, etc.)
+bcftools stats <path_to_input_vcf_gz> | grep '^SN'
+
+# Include per-sample statistics for all samples
+bcftools stats <__s___samples_> - <path_to_input_vcf_gz> > <path_to_stats_txt>
+
+# Compare two indexed files, reporting statistics for shared and unique sites
+bcftools stats <path_to_a_vcf_gz> <path_to_b_vcf_gz> > <path_to_stats_txt>
+
+# Generate statistics only for sites whose `FILTER` column is `PASS`
+bcftools stats <__f___apply_filters_> PASS <path_to_input_vcf_gz> > <path_to_stats_txt>
+
+# Generate statistics with a reference genome to report indel context
+bcftools stats <__F___fasta_ref_> <path_to_reference_fa> <path_to_input_vcf_gz> > <path_to_stats_txt>
+
+# Plot the statistics into a directory of charts
+plot-vcfstats <__p___prefix_> <path_to_output_directory> <path_to_stats_txt>

@@ -1,0 +1,16 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/linux/virt-convert.md
+
+% virt-convert, linux
+
+# Convert an OVA archive into a libvirt guest and start it
+virt-convert <path_to_vm_ova>
+
+# Convert an extracted virtual machine containing `.vmx` and `.vmdk` files to qcow2 format
+virt-convert <path_to_directory> <__D___disk_format_> qcow2
+
+# Copy disk images to a destination directory without converting their formats
+virt-convert <path_to_vm_vmx> <__D___disk_format_> none --destination <path_to_directory>
+
+# Preview the generated libvirt XML without performing the conversion
+virt-convert <path_to_vm_vmx> --print-xml

@@ -1,0 +1,28 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/common/bcftools-view.md
+
+% bcftools-view, common
+
+# Display a VCF or BCF file without its header
+bcftools view <__H___no_header_> <path_to_input_vcf_gz>
+
+# Display only the header of a file
+bcftools view <__h___header_only_> <path_to_input_vcf_gz>
+
+# Convert a VCF file to a compressed BCF file
+bcftools view <path_to_input_vcf> <__O___output_type_> b <__o___output_> <path_to_output_bcf>
+
+# Extract variants in a specific region from an indexed file
+bcftools view <__r___regions_> <chr1_10000_20000> <path_to_input_vcf_gz>
+
+# Keep only specific samples
+bcftools view <__s___samples_> <sample1_sample2____> <path_to_input_vcf_gz>
+
+# Keep only sites containing SNPs
+bcftools view <__v___types_> snps <path_to_input_vcf_gz>
+
+# Keep only sites matching an expression
+bcftools view <__i___include_> '{{QUAL>=30 && INFO/DP>10}}' <path_to_input_vcf_gz>
+
+# Keep only biallelic sites and write a compressed VCF file
+bcftools view <__m___min_alleles_> 2 <__M___max_alleles_> 2 <path_to_input_vcf_gz> <__O___output_type_> z <__o___output_> <path_to_output_vcf_gz>

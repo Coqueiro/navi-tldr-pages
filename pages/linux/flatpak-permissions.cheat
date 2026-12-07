@@ -1,0 +1,13 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/linux/flatpak-permissions.md
+
+% flatpak-permissions, linux
+
+# List all permission entries
+flatpak permissions
+
+# List permission entries in a specific table
+flatpak permissions <notifications_screenshot_background____>
+
+# List permission entries for a specific ID in a table
+flatpak permissions <notifications_screenshot_background____> <id>

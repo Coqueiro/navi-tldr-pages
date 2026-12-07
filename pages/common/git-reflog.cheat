@@ -11,3 +11,6 @@ git reflog <branch_name>
 
 # Show only the 5 latest entries in the reflog
 git reflog <__n___max_count_> 5
+
+# Mark all reflog entries for deletion via garbage collection
+git reflog --all --expire now

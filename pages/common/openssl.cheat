@@ -4,7 +4,7 @@
 % openssl, common
 
 # Generate a private key and encrypt the output file using AES-256
-openssl genpkey -algorithm <rsa_ec> -out <path_to_private_key> -aes256
+openssl genpkey -algorithm <rsa_ed25519____> -out <path_to_private_key> -aes256
 
 # Generate the corresponding public key from the private key `private.key` using `rsa`
 openssl rsa -in <path_to_private_key> -pubout -out <path_to_public_key>

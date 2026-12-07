@@ -1,0 +1,28 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/common/glab-config.md
+
+% glab-config, common
+
+# Display the value of a specific configuration key
+glab config get <key>
+
+# Open the global configuration file in the default text editor
+glab config edit
+
+# Display the value of a configuration key for a specific host
+glab config get <key> --host <host>
+
+# Set a configuration key in the current repository's configuration
+glab config set <key> "<value>"
+
+# Set a configuration key globally
+glab config set <key> "<value>" <__g___global_>
+
+# Set a configuration key for a specific host
+glab config set <key> "<value>" --host <host>
+
+# Open the local configuration file in the default text editor
+glab config edit <__l___local_>
+
+# Display the path to the global configuration file
+glab config path

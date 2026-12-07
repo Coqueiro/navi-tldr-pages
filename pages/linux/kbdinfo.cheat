@@ -1,0 +1,25 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/linux/kbdinfo.md
+
+% kbdinfo, linux
+
+# Show the current virtual console mode
+kbdinfo getmode
+
+# Check whether the virtual console is in text mode (returns an exit status)
+kbdinfo getmode text
+
+# Show the current keyboard mode
+kbdinfo gkbmode
+
+# Check whether the keyboard is using Unicode mode
+kbdinfo gkbmode unicode
+
+# Show the current Meta key handling mode
+kbdinfo gkbmeta
+
+# Show the current Caps Lock, Num Lock, and Scroll Lock states
+kbdinfo gkbled
+
+# Get keyboard information from a specific console
+kbdinfo -C <_dev_ttyN> <getmode_gkbmode_gkbmeta_gkbled>

@@ -1,0 +1,25 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/linux/kbd_mode.md
+
+% kbd_mode, linux
+
+# Show the current keyboard mode
+kbd_mode
+
+# Set the keyboard to ASCII mode (XLATE)
+kbd_mode <__a___ascii_>
+
+# Set the keyboard to Unicode mode (UNICODE)
+kbd_mode <__u___unicode_>
+
+# Set the keyboard to keycode mode (MEDIUMRAW)
+kbd_mode <__k___keycode_>
+
+# Set the keyboard to scancode mode (RAW)
+kbd_mode <__s___scancode_>
+
+# Set the keyboard mode of a specific console
+sudo kbd_mode <__C___console_> <_dev_ttyN> <__u___unicode_>
+
+# Force a keyboard mode change even if it makes the keyboard unusable
+kbd_mode <__f___force_> <__u___unicode_>

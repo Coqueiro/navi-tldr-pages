@@ -1,0 +1,16 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/linux/flatpak-pin.md
+
+% flatpak-pin, linux
+
+# List pinned patterns
+flatpak pin
+
+# Pin runtimes matching a pattern
+flatpak pin <org_freedesktop_Platform__24_08>
+
+# Pin a runtime in the current user installation
+flatpak pin <__u___user_> <org_freedesktop_Platform__24_08>
+
+# Remove a pin (the pattern must match exactly as shown by `flatpak pin`)
+flatpak pin --remove <org_freedesktop_Platform__24_08>

@@ -1,0 +1,22 @@
+; This has been extracted from
+; https://github.com/tldr-pages/tldr/blob/master/pages/linux/virt-admin.md
+
+% virt-admin, linux
+
+# Start the interactive administration shell
+virt-admin
+
+# Connect to a specific daemon and print the version
+virt-admin <__c___connect_> <virtqemud____system> version
+
+# Display clients connected to a server
+sudo virt-admin client-list <server>
+
+# Display information about a specific connected client
+sudo virt-admin client-info <server> <client_id>
+
+# Instruct the daemon to exit gracefully
+sudo virt-admin daemon-shutdown
+
+# Display help
+virt-admin help
